@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/kie/kie.py credits)",
+      "Bash(python3 tools/kie/kie.py models:*)",
+      "Bash(python3 tools/kie/kie.py show:*)",
+      "Bash(python3 tools/kie/kie.py prices:*)",
+      "Bash(python3 tools/kie/kie.py cheapest:*)",
+      "Bash(python3 tools/kie/kie.py estimate:*)",
+      "Bash(python3 tools/kie/kie.py status:*)"
+    ],
+    "ask": [
+      "Bash(python3 tools/kie/kie.py generate:*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/kie-spend-guard.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

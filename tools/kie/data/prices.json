@@ -1,0 +1,6931 @@
+{
+ "source": "https://api.kie.ai/client/v1/model-pricing/page",
+ "usd_per_credit": 0.005,
+ "rows": [
+  {
+   "desc": "KIE NSFW Moderation, Content Moderation, text / image / text + image",
+   "kind": "image",
+   "models": [
+    "kie/nsfw-moderation"
+   ],
+   "credits": 0.15,
+   "unit": "per request",
+   "usd": 0.00075,
+   "fal_usd": 0.001,
+   "page": "https://kie.ai/nsfw-moderation?model=kie%2Fnsfw-moderation"
+  },
+  {
+   "desc": "LTX 2.5 Pro, image to video, 1080p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-pro-image-to-video"
+   ],
+   "credits": 20.4,
+   "unit": "per second",
+   "usd": 0.102,
+   "fal_usd": 0.17,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-pro-image-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Pro, image to video, 720p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-pro-image-to-video"
+   ],
+   "credits": 14.4,
+   "unit": "per second",
+   "usd": 0.072,
+   "fal_usd": 0.12,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-pro-image-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Pro, text to video, 1080p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-pro-text-to-video"
+   ],
+   "credits": 20.4,
+   "unit": "per second",
+   "usd": 0.102,
+   "fal_usd": 0.17,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-pro-text-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Pro, text to video, 720p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-pro-text-to-video"
+   ],
+   "credits": 14.4,
+   "unit": "per second",
+   "usd": 0.072,
+   "fal_usd": 0.12,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-pro-text-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Fast, audio to video, 1440p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-fast-audio-to-video"
+   ],
+   "credits": 22.8,
+   "unit": "per second",
+   "usd": 0.114,
+   "fal_usd": 0.19,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-fast-audio-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Fast, audio to video, 1080p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-fast-audio-to-video"
+   ],
+   "credits": 15.6,
+   "unit": "per second",
+   "usd": 0.078,
+   "fal_usd": 0.13,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-fast-audio-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Fast, audio to video, 720p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-fast-audio-to-video"
+   ],
+   "credits": 10.8,
+   "unit": "per second",
+   "usd": 0.054,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-fast-audio-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Fast, image to video, 1440p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-fast-image-to-video"
+   ],
+   "credits": 22.8,
+   "unit": "per second",
+   "usd": 0.114,
+   "fal_usd": 0.19,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-fast-image-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Fast, image to video, 1080p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-fast-image-to-video"
+   ],
+   "credits": 15.6,
+   "unit": "per second",
+   "usd": 0.078,
+   "fal_usd": 0.13,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-fast-image-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Fast, image to video, 720p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-fast-image-to-video"
+   ],
+   "credits": 10.8,
+   "unit": "per second",
+   "usd": 0.054,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-fast-image-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Fast, text to video, 1440p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-fast-text-to-video"
+   ],
+   "credits": 22.8,
+   "unit": "per second",
+   "usd": 0.114,
+   "fal_usd": 0.19,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-fast-text-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Fast, text to video, 1080p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-fast-text-to-video"
+   ],
+   "credits": 15.6,
+   "unit": "per second",
+   "usd": 0.078,
+   "fal_usd": 0.13,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-fast-text-to-video"
+  },
+  {
+   "desc": "LTX 2.5 Fast, text to video, 720p",
+   "kind": "video",
+   "models": [
+    "ltx/2-5-fast-text-to-video"
+   ],
+   "credits": 10.8,
+   "unit": "per second",
+   "usd": 0.054,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/ltx-2-5?model=ltx%2F2-5-fast-text-to-video"
+  },
+  {
+   "desc": "kling image 4.0, long-image, input image (each)",
+   "kind": "image",
+   "models": [
+    "kling-4-0/long-image"
+   ],
+   "credits": 0.5,
+   "unit": "per image",
+   "usd": 0.0025,
+   "fal_usd": 0.003,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Flong-image"
+  },
+  {
+   "desc": "kling image 4.0, long-image, E-commerce Long 2K",
+   "kind": "image",
+   "models": [
+    "kling-4-0/long-image"
+   ],
+   "credits": 155.0,
+   "unit": "per image",
+   "usd": 0.775,
+   "fal_usd": 0.862,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Flong-image"
+  },
+  {
+   "desc": "kling image 4.0, long-image, E-commerce Long 1K",
+   "kind": "image",
+   "models": [
+    "kling-4-0/long-image"
+   ],
+   "credits": 141.0,
+   "unit": "per image",
+   "usd": 0.705,
+   "fal_usd": 0.784,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Flong-image"
+  },
+  {
+   "desc": "kling image 4.0, long-image, E-commerce Medium 2K",
+   "kind": "image",
+   "models": [
+    "kling-4-0/long-image"
+   ],
+   "credits": 99.0,
+   "unit": "per image",
+   "usd": 0.495,
+   "fal_usd": 0.549,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Flong-image"
+  },
+  {
+   "desc": "kling image 4.0, long-image, E-commerce Medium 1K",
+   "kind": "image",
+   "models": [
+    "kling-4-0/long-image"
+   ],
+   "credits": 84.5,
+   "unit": "per image",
+   "usd": 0.4225,
+   "fal_usd": 0.47,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Flong-image"
+  },
+  {
+   "desc": "kling image 4.0, long-image, E-commerce Short 2K",
+   "kind": "image",
+   "models": [
+    "kling-4-0/long-image"
+   ],
+   "credits": 51.0,
+   "unit": "per image",
+   "usd": 0.255,
+   "fal_usd": 0.282,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Flong-image"
+  },
+  {
+   "desc": "kling image 4.0, long-image, E-commerce Short 1K",
+   "kind": "image",
+   "models": [
+    "kling-4-0/long-image"
+   ],
+   "credits": 42.5,
+   "unit": "per image",
+   "usd": 0.2125,
+   "fal_usd": 0.235,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Flong-image"
+  },
+  {
+   "desc": "kling image 4.0, long-image, Webpage 2K",
+   "kind": "image",
+   "models": [
+    "kling-4-0/long-image"
+   ],
+   "credits": 107.5,
+   "unit": "per image",
+   "usd": 0.5375,
+   "fal_usd": 0.596,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Flong-image"
+  },
+  {
+   "desc": "kling image 4.0, long-image, Webpage 1K",
+   "kind": "image",
+   "models": [
+    "kling-4-0/long-image"
+   ],
+   "credits": 99.0,
+   "unit": "per image",
+   "usd": 0.495,
+   "fal_usd": 0.549,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Flong-image"
+  },
+  {
+   "desc": "kling image 4.0, image, reference image or element (each)",
+   "kind": "image",
+   "models": [
+    "kling-4-0/image"
+   ],
+   "credits": 0.5,
+   "unit": "per image",
+   "usd": 0.0025,
+   "fal_usd": 0.003,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Fimage"
+  },
+  {
+   "desc": "kling image 4.0, image, 8K",
+   "kind": "image",
+   "models": [
+    "kling-4-0/image"
+   ],
+   "credits": 28.3,
+   "unit": "per image",
+   "usd": 0.1415,
+   "fal_usd": 0.157,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Fimage"
+  },
+  {
+   "desc": "kling image 4.0, image, 4K",
+   "kind": "image",
+   "models": [
+    "kling-4-0/image"
+   ],
+   "credits": 17.0,
+   "unit": "per image",
+   "usd": 0.085,
+   "fal_usd": 0.094,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Fimage"
+  },
+  {
+   "desc": "kling image 4.0, image, 2K",
+   "kind": "image",
+   "models": [
+    "kling-4-0/image"
+   ],
+   "credits": 11.3,
+   "unit": "per image",
+   "usd": 0.0565,
+   "fal_usd": 0.063,
+   "page": "https://kie.ai/kling-image-4-0?model=kling-4-0%2Fimage"
+  },
+  {
+   "desc": "bytedance/seedance-2-5-flash, 720p with video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5-flash"
+   ],
+   "credits": 25.5,
+   "unit": "per second",
+   "usd": 0.1275,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5-flash"
+  },
+  {
+   "desc": "bytedance/seedance-2-5-flash, 720p no video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5-flash"
+   ],
+   "credits": 41.0,
+   "unit": "per second",
+   "usd": 0.205,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5-flash"
+  },
+  {
+   "desc": "bytedance/seedance-2-5-flash, 480p with video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5-flash"
+   ],
+   "credits": 11.5,
+   "unit": "per second",
+   "usd": 0.0575,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5-flash"
+  },
+  {
+   "desc": "bytedance/seedance-2-5-flash, 480p no video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5-flash"
+   ],
+   "credits": 18.5,
+   "unit": "per second",
+   "usd": 0.0925,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-2-extend, video, 720p",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-2-extend"
+   ],
+   "credits": 9.0,
+   "unit": "per second",
+   "usd": 0.045,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni-1-2-flash?model=google%2Fgemini-omni-flash-1-2-extend"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-2-extend, video, 360p",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-2-extend"
+   ],
+   "credits": 4.0,
+   "unit": "per second",
+   "usd": 0.02,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni-1-2-flash?model=google%2Fgemini-omni-flash-1-2-extend"
+  },
+  {
+   "desc": "MiniMax H3 Image, image edit, reference image (each)",
+   "kind": "image",
+   "models": [
+    "minimax-h3/image-edit"
+   ],
+   "credits": 0.5,
+   "unit": "per image",
+   "usd": 0.0025,
+   "fal_usd": 0.0065,
+   "page": "https://kie.ai/minimax-h3-image?model=minimax-h3%2Fimage-edit"
+  },
+  {
+   "desc": "MiniMax H3 Image, image edit, 4K (\u226420 MP)",
+   "kind": "image",
+   "models": [
+    "minimax-h3/image-edit"
+   ],
+   "credits": 5.5,
+   "unit": "per image",
+   "usd": 0.0275,
+   "fal_usd": 0.06879,
+   "page": "https://kie.ai/minimax-h3-image?model=minimax-h3%2Fimage-edit"
+  },
+  {
+   "desc": "MiniMax H3 Image, image edit, 1K / 2K (\u22644.5 MP)",
+   "kind": "image",
+   "models": [
+    "minimax-h3/image-edit"
+   ],
+   "credits": 1.8,
+   "unit": "per image",
+   "usd": 0.009,
+   "fal_usd": 0.02179,
+   "page": "https://kie.ai/minimax-h3-image?model=minimax-h3%2Fimage-edit"
+  },
+  {
+   "desc": "MiniMax H3 Image, text to image, 4K (\u226420 MP)",
+   "kind": "image",
+   "models": [
+    "minimax-h3/text-to-image"
+   ],
+   "credits": 5.5,
+   "unit": "per image",
+   "usd": 0.0275,
+   "fal_usd": 0.06879,
+   "page": "https://kie.ai/minimax-h3-image?model=minimax-h3%2Ftext-to-image"
+  },
+  {
+   "desc": "MiniMax H3 Image, text to image, 1K / 2K (\u22644.5 MP)",
+   "kind": "image",
+   "models": [
+    "minimax-h3/text-to-image"
+   ],
+   "credits": 1.8,
+   "unit": "per image",
+   "usd": 0.009,
+   "fal_usd": 0.02179,
+   "page": "https://kie.ai/minimax-h3-image?model=minimax-h3%2Ftext-to-image"
+  },
+  {
+   "desc": "Kie Image Upscale, image-upscale, 8K (\u226467.11 MP)",
+   "kind": "image",
+   "models": [
+    "kie/image-upscale"
+   ],
+   "credits": 12.0,
+   "unit": "per image",
+   "usd": 0.06,
+   "fal_usd": null,
+   "page": "https://kie.ai/image-upscaler"
+  },
+  {
+   "desc": "Kie Image Upscale, image-upscale, 4K (\u226416.78 MP)",
+   "kind": "image",
+   "models": [
+    "kie/image-upscale"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": null,
+   "page": "https://kie.ai/image-upscaler"
+  },
+  {
+   "desc": "Kie Image Upscale, image-upscale, 2K (\u22644.19 MP)",
+   "kind": "image",
+   "models": [
+    "kie/image-upscale"
+   ],
+   "credits": 1.5,
+   "unit": "per image",
+   "usd": 0.0075,
+   "fal_usd": null,
+   "page": "https://kie.ai/image-upscaler"
+  },
+  {
+   "desc": "seedream 5.5, Image to image, 3K",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-image-to-image"
+   ],
+   "credits": 14.2,
+   "unit": "per image",
+   "usd": 0.071,
+   "fal_usd": 0.079,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-image-to-image"
+  },
+  {
+   "desc": "seedream 5.5, Text to image, 3K",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-text-to-image"
+   ],
+   "credits": 14.2,
+   "unit": "per image",
+   "usd": 0.071,
+   "fal_usd": 0.079,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-text-to-image"
+  },
+  {
+   "desc": "seedream 5.5, input image, Image to image / layer decomposition",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-image-to-image"
+   ],
+   "credits": 1.44,
+   "unit": "per image",
+   "usd": 0.0072,
+   "fal_usd": 0.008,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-image-to-image"
+  },
+  {
+   "desc": "seedream 5.5, layer-decomposition, 2K",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-layer-decomposition"
+   ],
+   "credits": 6.3,
+   "unit": "per image",
+   "usd": 0.0315,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-layer-decomposition"
+  },
+  {
+   "desc": "seedream 5.5, layer-decomposition, 1.5K",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-layer-decomposition"
+   ],
+   "credits": 3.6,
+   "unit": "per image",
+   "usd": 0.018,
+   "fal_usd": 0.02,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-layer-decomposition"
+  },
+  {
+   "desc": "seedream 5.5, layer-decomposition, 1K",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-layer-decomposition"
+   ],
+   "credits": 3.6,
+   "unit": "per image",
+   "usd": 0.018,
+   "fal_usd": 0.02,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-layer-decomposition"
+  },
+  {
+   "desc": "seedream 5.5, Image to image, 2K",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-image-to-image"
+   ],
+   "credits": 6.3,
+   "unit": "per image",
+   "usd": 0.0315,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-image-to-image"
+  },
+  {
+   "desc": "seedream 5.5, Image to image, 1.5K",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-image-to-image"
+   ],
+   "credits": 3.6,
+   "unit": "per image",
+   "usd": 0.018,
+   "fal_usd": 0.02,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-image-to-image"
+  },
+  {
+   "desc": "seedream 5.5, Image to image, 1K",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-image-to-image"
+   ],
+   "credits": 3.6,
+   "unit": "per image",
+   "usd": 0.018,
+   "fal_usd": 0.02,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-image-to-image"
+  },
+  {
+   "desc": "seedream 5.5, Text to image, 2K",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-text-to-image"
+   ],
+   "credits": 6.3,
+   "unit": "per image",
+   "usd": 0.0315,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-text-to-image"
+  },
+  {
+   "desc": "seedream 5.5, Text to image, 1.5K",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-text-to-image"
+   ],
+   "credits": 3.6,
+   "unit": "per image",
+   "usd": 0.018,
+   "fal_usd": 0.02,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-text-to-image"
+  },
+  {
+   "desc": "seedream 5.5, Text to image, 1K",
+   "kind": "image",
+   "models": [
+    "seedream/5-5-text-to-image"
+   ],
+   "credits": 3.6,
+   "unit": "per image",
+   "usd": 0.018,
+   "fal_usd": 0.02,
+   "page": "https://kie.ai/seedream-5-5?model=seedream%2F5-5-text-to-image"
+  },
+  {
+   "desc": "KIE Video Upscale, Video to Video, 4K output, per second",
+   "kind": "video",
+   "models": [
+    "video/upscale"
+   ],
+   "credits": 6.0,
+   "unit": "per second",
+   "usd": 0.03,
+   "fal_usd": null,
+   "page": "https://kie.ai/video-upscaler"
+  },
+  {
+   "desc": "KIE Video Upscale, Video to Video, 2K output, per second",
+   "kind": "video",
+   "models": [
+    "video/upscale"
+   ],
+   "credits": 3.0,
+   "unit": "per second",
+   "usd": 0.015,
+   "fal_usd": null,
+   "page": "https://kie.ai/video-upscaler"
+  },
+  {
+   "desc": "KIE Video Upscale, Video to Video, 1080P output, per second",
+   "kind": "video",
+   "models": [
+    "video/upscale"
+   ],
+   "credits": 1.5,
+   "unit": "per second",
+   "usd": 0.0075,
+   "fal_usd": null,
+   "page": "https://kie.ai/video-upscaler"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-2, video, 4k",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-2"
+   ],
+   "credits": 22.0,
+   "unit": "per second",
+   "usd": 0.11,
+   "fal_usd": 0.209,
+   "page": "https://kie.ai/gemini-omni-1-2-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-2, video, 1080p",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-2"
+   ],
+   "credits": 10.0,
+   "unit": "per second",
+   "usd": 0.05,
+   "fal_usd": 0.104,
+   "page": "https://kie.ai/gemini-omni-1-2-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-2, video, 720p",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-2"
+   ],
+   "credits": 9.0,
+   "unit": "per second",
+   "usd": 0.045,
+   "fal_usd": 0.07,
+   "page": "https://kie.ai/gemini-omni-1-2-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-2, video, 360p",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-2"
+   ],
+   "credits": 4.0,
+   "unit": "per second",
+   "usd": 0.02,
+   "fal_usd": 0.023,
+   "page": "https://kie.ai/gemini-omni-1-2-flash"
+  },
+  {
+   "desc": "gpt-image-2-6-sunburst, text-to-image / image-to-image, Image Output",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/sunburst-text-to-image",
+    "gpt-image-2-6/sunburst-image-to-image"
+   ],
+   "credits": 5400.0,
+   "unit": "per million tokens",
+   "usd": 27.0,
+   "fal_usd": 30.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fsunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-sunburst, text-to-image / image-to-image, Cached Image Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/sunburst-text-to-image",
+    "gpt-image-2-6/sunburst-image-to-image"
+   ],
+   "credits": 360.0,
+   "unit": "per million tokens",
+   "usd": 1.8,
+   "fal_usd": 2.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fsunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-sunburst, text-to-image / image-to-image, Image Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/sunburst-text-to-image",
+    "gpt-image-2-6/sunburst-image-to-image"
+   ],
+   "credits": 1440.0,
+   "unit": "per million tokens",
+   "usd": 7.2,
+   "fal_usd": 8.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fsunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-sunburst, text-to-image / image-to-image, Cached Text Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/sunburst-text-to-image",
+    "gpt-image-2-6/sunburst-image-to-image"
+   ],
+   "credits": 225.0,
+   "unit": "per million tokens",
+   "usd": 1.125,
+   "fal_usd": 1.25,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fsunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-sunburst, text-to-image / image-to-image, Text Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/sunburst-text-to-image",
+    "gpt-image-2-6/sunburst-image-to-image"
+   ],
+   "credits": 900.0,
+   "unit": "per million tokens",
+   "usd": 4.5,
+   "fal_usd": 5.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fsunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-sunburst, SVG output, gpt-5.6-luna Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/sunburst-text-to-image"
+   ],
+   "credits": 36.0,
+   "unit": "per million tokens",
+   "usd": 0.18,
+   "fal_usd": 0.2,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fsunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-sunburst, SVG output, gpt-5.6-luna Output",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/sunburst-text-to-image"
+   ],
+   "credits": 216.0,
+   "unit": "per million tokens",
+   "usd": 1.08,
+   "fal_usd": 1.2,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fsunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-sunburst, SVG output, gpt-6-sol Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/sunburst-text-to-image"
+   ],
+   "credits": 360.0,
+   "unit": "per million tokens",
+   "usd": 1.8,
+   "fal_usd": 2.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fsunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-sunburst, SVG output, gpt-6-sol Output",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/sunburst-text-to-image"
+   ],
+   "credits": 1800.0,
+   "unit": "per million tokens",
+   "usd": 9.0,
+   "fal_usd": 10.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fsunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-sunburst, SVG output, gpt-5.6-terra Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/sunburst-text-to-image"
+   ],
+   "credits": 360.0,
+   "unit": "per million tokens",
+   "usd": 1.8,
+   "fal_usd": 2.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fsunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-sunburst, SVG output, gpt-5.6-terra Output",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/sunburst-text-to-image"
+   ],
+   "credits": 2160.0,
+   "unit": "per million tokens",
+   "usd": 10.8,
+   "fal_usd": 12.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fsunburst-text-to-image"
+  },
+  {
+   "desc": "kling 4.0 flash, keyframe-to-video, 720P",
+   "kind": "video",
+   "models": [
+    "kling-4.0/flash-keyframe-to-video"
+   ],
+   "credits": 17.0,
+   "unit": "per second",
+   "usd": 0.085,
+   "fal_usd": 0.094,
+   "page": "https://kie.ai/kling-4-0-flash?model=kling-4.0%2Fflash-keyframe-to-video"
+  },
+  {
+   "desc": "kling 4.0 flash, reference-to-video, 720P with video input",
+   "kind": "video",
+   "models": [
+    "kling-4.0/flash-reference-to-video"
+   ],
+   "credits": 11.3,
+   "unit": "per second",
+   "usd": 0.0565,
+   "fal_usd": 0.063,
+   "page": "https://kie.ai/kling-4-0-flash?model=kling-4.0%2Fflash-reference-to-video"
+  },
+  {
+   "desc": "kling 4.0 flash, reference-to-video, 720P no video input",
+   "kind": "video",
+   "models": [
+    "kling-4.0/flash-reference-to-video"
+   ],
+   "credits": 17.0,
+   "unit": "per second",
+   "usd": 0.085,
+   "fal_usd": 0.094,
+   "page": "https://kie.ai/kling-4-0-flash?model=kling-4.0%2Fflash-reference-to-video"
+  },
+  {
+   "desc": "gpt-image-2-6-economy, image-to-image, 1K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/economy-image-to-image"
+   ],
+   "credits": 5.0,
+   "unit": "per image",
+   "usd": 0.025,
+   "fal_usd": 0.0527,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Feconomy-image-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-economy, text-to-image, 1K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/economy-text-to-image"
+   ],
+   "credits": 5.0,
+   "unit": "per image",
+   "usd": 0.025,
+   "fal_usd": 0.0527,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Feconomy-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-flare, text-to-image / image-to-image, Image Output",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/flare-text-to-image",
+    "gpt-image-2-6/flare-image-to-image"
+   ],
+   "credits": 5400.0,
+   "unit": "per million tokens",
+   "usd": 27.0,
+   "fal_usd": 30.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fflare-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-flare, text-to-image / image-to-image, Cached Image Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/flare-text-to-image",
+    "gpt-image-2-6/flare-image-to-image"
+   ],
+   "credits": 360.0,
+   "unit": "per million tokens",
+   "usd": 1.8,
+   "fal_usd": 2.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fflare-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-flare, text-to-image / image-to-image, Image Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/flare-text-to-image",
+    "gpt-image-2-6/flare-image-to-image"
+   ],
+   "credits": 1440.0,
+   "unit": "per million tokens",
+   "usd": 7.2,
+   "fal_usd": 8.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fflare-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-flare, text-to-image / image-to-image, Cached Text Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/flare-text-to-image",
+    "gpt-image-2-6/flare-image-to-image"
+   ],
+   "credits": 225.0,
+   "unit": "per million tokens",
+   "usd": 1.125,
+   "fal_usd": 1.25,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fflare-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-flare, text-to-image / image-to-image, Text Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/flare-text-to-image",
+    "gpt-image-2-6/flare-image-to-image"
+   ],
+   "credits": 900.0,
+   "unit": "per million tokens",
+   "usd": 4.5,
+   "fal_usd": 5.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fflare-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-flare, SVG output, gpt-5.6-luna Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/flare-text-to-image"
+   ],
+   "credits": 36.0,
+   "unit": "per million tokens",
+   "usd": 0.18,
+   "fal_usd": 0.2,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fflare-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-flare, SVG output, gpt-5.6-luna Output",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/flare-text-to-image"
+   ],
+   "credits": 216.0,
+   "unit": "per million tokens",
+   "usd": 1.08,
+   "fal_usd": 1.2,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fflare-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-flare, SVG output, gpt-6-sol Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/flare-text-to-image"
+   ],
+   "credits": 360.0,
+   "unit": "per million tokens",
+   "usd": 1.8,
+   "fal_usd": 2.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fflare-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-flare, SVG output, gpt-6-sol Output",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/flare-text-to-image"
+   ],
+   "credits": 1800.0,
+   "unit": "per million tokens",
+   "usd": 9.0,
+   "fal_usd": 10.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fflare-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-flare, SVG output, gpt-5.6-terra Input",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/flare-text-to-image"
+   ],
+   "credits": 360.0,
+   "unit": "per million tokens",
+   "usd": 1.8,
+   "fal_usd": 2.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fflare-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-6-flare, SVG output, gpt-5.6-terra Output",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-6/flare-text-to-image"
+   ],
+   "credits": 2160.0,
+   "unit": "per million tokens",
+   "usd": 10.8,
+   "fal_usd": 12.0,
+   "page": "https://kie.ai/gpt-image-2-6?model=gpt-image-2-6%2Fflare-text-to-image"
+  },
+  {
+   "desc": "omnihuman-2-0, avatar video, 720p",
+   "kind": "video",
+   "models": [
+    "omnihuman-2-0"
+   ],
+   "credits": 14.0,
+   "unit": "per second",
+   "usd": 0.07,
+   "fal_usd": 0.07,
+   "page": "https://kie.ai/omnihuman-2-0?model=omnihuman-2-0"
+  },
+  {
+   "desc": "pixverse-v6-max, Text /Image to Video, 360p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6-max/image-to-video",
+    "pixverse-v6-max/text-to-video"
+   ],
+   "credits": 4.8,
+   "unit": "per second",
+   "usd": 0.024,
+   "fal_usd": 0.0267,
+   "page": "https://kie.ai/pixverse-v6-max?model=pixverse-v6-max%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6-max, Text /Image to Video, 360p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6-max/image-to-video",
+    "pixverse-v6-max/text-to-video"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.04,
+   "page": "https://kie.ai/pixverse-v6-max?model=pixverse-v6-max%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6-max, Text /Image to Video, 540p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6-max/image-to-video",
+    "pixverse-v6-max/text-to-video"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.04,
+   "page": "https://kie.ai/pixverse-v6-max?model=pixverse-v6-max%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6-max, Text /Image to Video, 540p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6-max/image-to-video",
+    "pixverse-v6-max/text-to-video"
+   ],
+   "credits": 8.8,
+   "unit": "per second",
+   "usd": 0.044,
+   "fal_usd": 0.0489,
+   "page": "https://kie.ai/pixverse-v6-max?model=pixverse-v6-max%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6-max, Text /Image to Video, 720p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6-max/image-to-video",
+    "pixverse-v6-max/text-to-video"
+   ],
+   "credits": 8.8,
+   "unit": "per second",
+   "usd": 0.044,
+   "fal_usd": 0.0489,
+   "page": "https://kie.ai/pixverse-v6-max?model=pixverse-v6-max%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6-max, Text /Image to Video, 720p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6-max/image-to-video",
+    "pixverse-v6-max/text-to-video"
+   ],
+   "credits": 12.0,
+   "unit": "per second",
+   "usd": 0.06,
+   "fal_usd": 0.0667,
+   "page": "https://kie.ai/pixverse-v6-max?model=pixverse-v6-max%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6-max, Text /Image to Video, 1080p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6-max/image-to-video",
+    "pixverse-v6-max/text-to-video"
+   ],
+   "credits": 17.6,
+   "unit": "per second",
+   "usd": 0.088,
+   "fal_usd": 0.0978,
+   "page": "https://kie.ai/pixverse-v6-max?model=pixverse-v6-max%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6-max, Text /Image to Video, 1080p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6-max/image-to-video",
+    "pixverse-v6-max/text-to-video"
+   ],
+   "credits": 22.4,
+   "unit": "per second",
+   "usd": 0.112,
+   "fal_usd": 0.1244,
+   "page": "https://kie.ai/pixverse-v6-max?model=pixverse-v6-max%2Fimage-to-video"
+  },
+  {
+   "desc": "kling 4.0, keyframe-to-video, 4K",
+   "kind": "video",
+   "models": [
+    "kling-4.0/keyframe-to-video"
+   ],
+   "credits": 99.0,
+   "unit": "per second",
+   "usd": 0.495,
+   "fal_usd": 0.549,
+   "page": "https://kie.ai/kling-4-0?model=kling-4.0%2Fkeyframe-to-video"
+  },
+  {
+   "desc": "kling 4.0, reference-to-video, 4K with video input",
+   "kind": "video",
+   "models": [
+    "kling-4.0/reference-to-video"
+   ],
+   "credits": 59.0,
+   "unit": "per second",
+   "usd": 0.295,
+   "fal_usd": 0.329,
+   "page": "https://kie.ai/kling-4-0?model=kling-4.0%2Freference-to-video"
+  },
+  {
+   "desc": "kling 4.0, reference-to-video, 4K no video input",
+   "kind": "video",
+   "models": [
+    "kling-4.0/reference-to-video"
+   ],
+   "credits": 99.0,
+   "unit": "per second",
+   "usd": 0.495,
+   "fal_usd": 0.549,
+   "page": "https://kie.ai/kling-4-0?model=kling-4.0%2Freference-to-video"
+  },
+  {
+   "desc": "kling 4.0, HDR add-on, 4K (output seconds only)",
+   "kind": "video",
+   "models": [
+    "kling-4.0/keyframe-to-video",
+    "kling-4.0/reference-to-video"
+   ],
+   "credits": 14.0,
+   "unit": "per second",
+   "usd": 0.07,
+   "fal_usd": 0.078,
+   "page": "https://kie.ai/kling-4-0"
+  },
+  {
+   "desc": "kling 4.0, HDR add-on, 1080P (output seconds only)",
+   "kind": "video",
+   "models": [
+    "kling-4.0/keyframe-to-video",
+    "kling-4.0/reference-to-video"
+   ],
+   "credits": 8.5,
+   "unit": "per second",
+   "usd": 0.0425,
+   "fal_usd": 0.047,
+   "page": "https://kie.ai/kling-4-0"
+  },
+  {
+   "desc": "kling 4.0, keyframe-to-video, 1080P",
+   "kind": "video",
+   "models": [
+    "kling-4.0/keyframe-to-video"
+   ],
+   "credits": 42.5,
+   "unit": "per second",
+   "usd": 0.2125,
+   "fal_usd": 0.235,
+   "page": "https://kie.ai/kling-4-0?model=kling-4.0%2Fkeyframe-to-video"
+  },
+  {
+   "desc": "kling 4.0, keyframe-to-video, 720P",
+   "kind": "video",
+   "models": [
+    "kling-4.0/keyframe-to-video"
+   ],
+   "credits": 28.5,
+   "unit": "per second",
+   "usd": 0.1425,
+   "fal_usd": 0.157,
+   "page": "https://kie.ai/kling-4-0?model=kling-4.0%2Fkeyframe-to-video"
+  },
+  {
+   "desc": "kling 4.0, reference-to-video, 1080P with video input",
+   "kind": "video",
+   "models": [
+    "kling-4.0/reference-to-video"
+   ],
+   "credits": 25.5,
+   "unit": "per second",
+   "usd": 0.1275,
+   "fal_usd": 0.141,
+   "page": "https://kie.ai/kling-4-0?model=kling-4.0%2Freference-to-video"
+  },
+  {
+   "desc": "kling 4.0, reference-to-video, 720P with video input",
+   "kind": "video",
+   "models": [
+    "kling-4.0/reference-to-video"
+   ],
+   "credits": 17.0,
+   "unit": "per second",
+   "usd": 0.085,
+   "fal_usd": 0.094,
+   "page": "https://kie.ai/kling-4-0?model=kling-4.0%2Freference-to-video"
+  },
+  {
+   "desc": "kling 4.0, reference-to-video, 1080P no video input",
+   "kind": "video",
+   "models": [
+    "kling-4.0/reference-to-video"
+   ],
+   "credits": 42.5,
+   "unit": "per second",
+   "usd": 0.2125,
+   "fal_usd": 0.235,
+   "page": "https://kie.ai/kling-4-0?model=kling-4.0%2Freference-to-video"
+  },
+  {
+   "desc": "kling 4.0, reference-to-video, 720P no video input",
+   "kind": "video",
+   "models": [
+    "kling-4.0/reference-to-video"
+   ],
+   "credits": 28.5,
+   "unit": "per second",
+   "usd": 0.1425,
+   "fal_usd": 0.157,
+   "page": "https://kie.ai/kling-4-0?model=kling-4.0%2Freference-to-video"
+  },
+  {
+   "desc": "Black Forest Labs Flux 3 Klein, image editing, 4K",
+   "kind": "image",
+   "models": [
+    "flux-3/klein-edit-image"
+   ],
+   "credits": 6.5,
+   "unit": "per image",
+   "usd": 0.0325,
+   "fal_usd": 0.036,
+   "page": "https://kie.ai/flux-3?model=flux-3%2Fklein-edit-image"
+  },
+  {
+   "desc": "Black Forest Labs Flux 3 Klein, image editing, 2K",
+   "kind": "image",
+   "models": [
+    "flux-3/klein-edit-image"
+   ],
+   "credits": 2.5,
+   "unit": "per image",
+   "usd": 0.0125,
+   "fal_usd": 0.014,
+   "page": "https://kie.ai/flux-3?model=flux-3%2Fklein-edit-image"
+  },
+  {
+   "desc": "Black Forest Labs Flux 3 Klein, image editing, 1K",
+   "kind": "image",
+   "models": [
+    "flux-3/klein-edit-image"
+   ],
+   "credits": 1.6,
+   "unit": "per image",
+   "usd": 0.008,
+   "fal_usd": 0.009,
+   "page": "https://kie.ai/flux-3?model=flux-3%2Fklein-edit-image"
+  },
+  {
+   "desc": "Black Forest Labs Flux 3 Klein, text to image, 4K",
+   "kind": "image",
+   "models": [
+    "flux-3/klein-text-to-image"
+   ],
+   "credits": 6.5,
+   "unit": "per image",
+   "usd": 0.0325,
+   "fal_usd": 0.036,
+   "page": "https://kie.ai/flux-3?model=flux-3%2Fklein-text-to-image"
+  },
+  {
+   "desc": "Black Forest Labs Flux 3 Klein, text to image, 2K",
+   "kind": "image",
+   "models": [
+    "flux-3/klein-text-to-image"
+   ],
+   "credits": 2.5,
+   "unit": "per image",
+   "usd": 0.0125,
+   "fal_usd": 0.014,
+   "page": "https://kie.ai/flux-3?model=flux-3%2Fklein-text-to-image"
+  },
+  {
+   "desc": "Black Forest Labs Flux 3 Klein, text to image, 1K",
+   "kind": "image",
+   "models": [
+    "flux-3/klein-text-to-image"
+   ],
+   "credits": 1.6,
+   "unit": "per image",
+   "usd": 0.008,
+   "fal_usd": 0.009,
+   "page": "https://kie.ai/flux-3?model=flux-3%2Fklein-text-to-image"
+  },
+  {
+   "desc": "wan 2.6 flash, video-to-video, without audio-5.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-video-to-video"
+   ],
+   "credits": 30.0,
+   "unit": "per video",
+   "usd": 0.15,
+   "fal_usd": 0.1875,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-video-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, video-to-video, without audio-10.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-video-to-video"
+   ],
+   "credits": 60.0,
+   "unit": "per video",
+   "usd": 0.3,
+   "fal_usd": 0.375,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-video-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, video-to-video, with audio-10.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-video-to-video"
+   ],
+   "credits": 120.0,
+   "unit": "per video",
+   "usd": 0.6,
+   "fal_usd": 0.75,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-video-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, video-to-video, with audio-5.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-video-to-video"
+   ],
+   "credits": 60.0,
+   "unit": "per video",
+   "usd": 0.3,
+   "fal_usd": 0.375,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-video-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, video-to-video, without audio-5.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-video-to-video"
+   ],
+   "credits": 20.0,
+   "unit": "per video",
+   "usd": 0.1,
+   "fal_usd": 0.125,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-video-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, video-to-video, without audio-10.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-video-to-video"
+   ],
+   "credits": 40.0,
+   "unit": "per video",
+   "usd": 0.2,
+   "fal_usd": 0.25,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-video-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, video-to-video, with audio-10.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-video-to-video"
+   ],
+   "credits": 80.0,
+   "unit": "per video",
+   "usd": 0.4,
+   "fal_usd": 0.5,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-video-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, without audio-15.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 90.0,
+   "unit": "per video",
+   "usd": 0.45,
+   "fal_usd": 0.5625,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, video-to-video, with audio-5.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-video-to-video"
+   ],
+   "credits": 40.0,
+   "unit": "per video",
+   "usd": 0.2,
+   "fal_usd": 0.25,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-video-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, without audio-10.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 60.0,
+   "unit": "per video",
+   "usd": 0.3,
+   "fal_usd": 0.375,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, without audio-5.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 30.0,
+   "unit": "per video",
+   "usd": 0.15,
+   "fal_usd": 0.1875,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, with audio-10.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 120.0,
+   "unit": "per video",
+   "usd": 0.6,
+   "fal_usd": 0.75,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, with audio-15.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 180.0,
+   "unit": "per video",
+   "usd": 0.9,
+   "fal_usd": 1.125,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, with audio-5.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 60.0,
+   "unit": "per video",
+   "usd": 0.3,
+   "fal_usd": 0.375,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, without audio-15.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 60.0,
+   "unit": "per video",
+   "usd": 0.3,
+   "fal_usd": 0.375,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, without audio-5.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 20.0,
+   "unit": "per video",
+   "usd": 0.1,
+   "fal_usd": 0.125,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, without audio-10.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 40.0,
+   "unit": "per video",
+   "usd": 0.2,
+   "fal_usd": 0.25,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, with audio-15.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 120.0,
+   "unit": "per video",
+   "usd": 0.6,
+   "fal_usd": 0.75,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, with audio-10.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 80.0,
+   "unit": "per video",
+   "usd": 0.4,
+   "fal_usd": 0.5,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "wan 2.6 flash, image-to-video, with audio-5.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-flash-image-to-video"
+   ],
+   "credits": 40.0,
+   "unit": "per video",
+   "usd": 0.2,
+   "fal_usd": 0.25,
+   "page": "https://kie.ai/wan-2-6-flash?model=wan%2F2-6-flash-image-to-video"
+  },
+  {
+   "desc": "Vidu Q4, reference-to-video, 4k",
+   "kind": "video",
+   "models": [
+    "vidu-q4/reference-to-video"
+   ],
+   "credits": 62.4,
+   "unit": "per second",
+   "usd": 0.312,
+   "fal_usd": 0.39,
+   "page": "https://kie.ai/vidu-q4?model=vidu-q4%2Freference-to-video"
+  },
+  {
+   "desc": "Vidu Q4, reference-to-video, 2k",
+   "kind": "video",
+   "models": [
+    "vidu-q4/reference-to-video"
+   ],
+   "credits": 30.4,
+   "unit": "per second",
+   "usd": 0.152,
+   "fal_usd": 0.19,
+   "page": "https://kie.ai/vidu-q4?model=vidu-q4%2Freference-to-video"
+  },
+  {
+   "desc": "Vidu Q4, reference-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "vidu-q4/reference-to-video"
+   ],
+   "credits": 19.2,
+   "unit": "per second",
+   "usd": 0.096,
+   "fal_usd": 0.12,
+   "page": "https://kie.ai/vidu-q4?model=vidu-q4%2Freference-to-video"
+  },
+  {
+   "desc": "Vidu Q4, reference-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "vidu-q4/reference-to-video"
+   ],
+   "credits": 15.2,
+   "unit": "per second",
+   "usd": 0.076,
+   "fal_usd": 0.095,
+   "page": "https://kie.ai/vidu-q4?model=vidu-q4%2Freference-to-video"
+  },
+  {
+   "desc": "Vidu Q4, reference-to-video, 540p",
+   "kind": "video",
+   "models": [
+    "vidu-q4/reference-to-video"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/vidu-q4?model=vidu-q4%2Freference-to-video"
+  },
+  {
+   "desc": "Vidu Q4, image-to-video, 4k",
+   "kind": "video",
+   "models": [
+    "vidu-q4/image-to-video"
+   ],
+   "credits": 62.4,
+   "unit": "per second",
+   "usd": 0.312,
+   "fal_usd": 0.39,
+   "page": "https://kie.ai/vidu-q4?model=vidu-q4%2Fimage-to-video"
+  },
+  {
+   "desc": "Vidu Q4, image-to-video, 2k",
+   "kind": "video",
+   "models": [
+    "vidu-q4/image-to-video"
+   ],
+   "credits": 30.4,
+   "unit": "per second",
+   "usd": 0.152,
+   "fal_usd": 0.19,
+   "page": "https://kie.ai/vidu-q4?model=vidu-q4%2Fimage-to-video"
+  },
+  {
+   "desc": "Vidu Q4, image-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "vidu-q4/image-to-video"
+   ],
+   "credits": 19.2,
+   "unit": "per second",
+   "usd": 0.096,
+   "fal_usd": 0.12,
+   "page": "https://kie.ai/vidu-q4?model=vidu-q4%2Fimage-to-video"
+  },
+  {
+   "desc": "Vidu Q4, image-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "vidu-q4/image-to-video"
+   ],
+   "credits": 15.2,
+   "unit": "per second",
+   "usd": 0.076,
+   "fal_usd": 0.095,
+   "page": "https://kie.ai/vidu-q4?model=vidu-q4%2Fimage-to-video"
+  },
+  {
+   "desc": "Vidu Q4, image-to-video, 540p",
+   "kind": "video",
+   "models": [
+    "vidu-q4/image-to-video"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/vidu-q4?model=vidu-q4%2Fimage-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, reference-to-video, 4k with video input",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/reference-to-video"
+   ],
+   "credits": 75.5,
+   "unit": "per second",
+   "usd": 0.3775,
+   "fal_usd": 0.42,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Freference-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, reference-to-video, 4k with native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/reference-to-video"
+   ],
+   "credits": 75.5,
+   "unit": "per second",
+   "usd": 0.3775,
+   "fal_usd": 0.42,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Freference-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, reference-to-video, 4k no native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/reference-to-video"
+   ],
+   "credits": 75.5,
+   "unit": "per second",
+   "usd": 0.3775,
+   "fal_usd": 0.42,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Freference-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, reference-to-video, 1080p with video input",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/reference-to-video"
+   ],
+   "credits": 30.2,
+   "unit": "per second",
+   "usd": 0.151,
+   "fal_usd": 0.168,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Freference-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, reference-to-video, 1080p with native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/reference-to-video"
+   ],
+   "credits": 25.2,
+   "unit": "per second",
+   "usd": 0.126,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Freference-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, reference-to-video, 1080p no native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/reference-to-video"
+   ],
+   "credits": 20.2,
+   "unit": "per second",
+   "usd": 0.101,
+   "fal_usd": 0.112,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Freference-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, reference-to-video, 720p with video input",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/reference-to-video"
+   ],
+   "credits": 22.7,
+   "unit": "per second",
+   "usd": 0.1135,
+   "fal_usd": 0.126,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Freference-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, reference-to-video, 720p with native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/reference-to-video"
+   ],
+   "credits": 20.2,
+   "unit": "per second",
+   "usd": 0.101,
+   "fal_usd": 0.112,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Freference-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, reference-to-video, 720p no native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/reference-to-video"
+   ],
+   "credits": 15.1,
+   "unit": "per second",
+   "usd": 0.0755,
+   "fal_usd": 0.084,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Freference-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, transformation, 4k",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/transformation"
+   ],
+   "credits": 75.5,
+   "unit": "per second",
+   "usd": 0.3775,
+   "fal_usd": 0.42,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Ftransformation"
+  },
+  {
+   "desc": "kling 3.0 omni, transformation, 1080p",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/transformation"
+   ],
+   "credits": 30.2,
+   "unit": "per second",
+   "usd": 0.151,
+   "fal_usd": 0.168,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Ftransformation"
+  },
+  {
+   "desc": "kling 3.0 omni, transformation, 720p",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/transformation"
+   ],
+   "credits": 22.7,
+   "unit": "per second",
+   "usd": 0.1135,
+   "fal_usd": 0.126,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Ftransformation"
+  },
+  {
+   "desc": "kling 3.0 omni, image-to-video, 4k with native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/image-to-video"
+   ],
+   "credits": 75.5,
+   "unit": "per second",
+   "usd": 0.3775,
+   "fal_usd": 0.42,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Fimage-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, image-to-video, 4k no native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/image-to-video"
+   ],
+   "credits": 75.5,
+   "unit": "per second",
+   "usd": 0.3775,
+   "fal_usd": 0.42,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Fimage-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, image-to-video, 1080p with native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/image-to-video"
+   ],
+   "credits": 25.2,
+   "unit": "per second",
+   "usd": 0.126,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Fimage-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, image-to-video, 1080p no native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/image-to-video"
+   ],
+   "credits": 20.2,
+   "unit": "per second",
+   "usd": 0.101,
+   "fal_usd": 0.112,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Fimage-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, image-to-video, 720p with native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/image-to-video"
+   ],
+   "credits": 20.2,
+   "unit": "per second",
+   "usd": 0.101,
+   "fal_usd": 0.112,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Fimage-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, image-to-video, 720p no native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/image-to-video"
+   ],
+   "credits": 15.1,
+   "unit": "per second",
+   "usd": 0.0755,
+   "fal_usd": 0.084,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Fimage-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, text-to-video, 4k with native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/text-to-video"
+   ],
+   "credits": 75.5,
+   "unit": "per second",
+   "usd": 0.3775,
+   "fal_usd": 0.42,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Ftext-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, text-to-video, 4k no native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/text-to-video"
+   ],
+   "credits": 75.5,
+   "unit": "per second",
+   "usd": 0.3775,
+   "fal_usd": 0.42,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Ftext-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, text-to-video, 1080p with native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/text-to-video"
+   ],
+   "credits": 25.2,
+   "unit": "per second",
+   "usd": 0.126,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Ftext-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, text-to-video, 1080p no native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/text-to-video"
+   ],
+   "credits": 20.2,
+   "unit": "per second",
+   "usd": 0.101,
+   "fal_usd": 0.112,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Ftext-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, text-to-video, 720p with native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/text-to-video"
+   ],
+   "credits": 20.2,
+   "unit": "per second",
+   "usd": 0.101,
+   "fal_usd": 0.112,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Ftext-to-video"
+  },
+  {
+   "desc": "kling 3.0 omni, text-to-video, 720p no native audio",
+   "kind": "video",
+   "models": [
+    "kling-3.0-omni/text-to-video"
+   ],
+   "credits": 15.1,
+   "unit": "per second",
+   "usd": 0.0755,
+   "fal_usd": 0.084,
+   "page": "https://kie.ai/kling-o3?model=kling-3.0-omni%2Ftext-to-video"
+  },
+  {
+   "desc": "nano-banana-2-1, 4K",
+   "kind": "image",
+   "models": [
+    "nano-banana-2-1"
+   ],
+   "credits": 9.0,
+   "unit": "per image",
+   "usd": 0.045,
+   "fal_usd": 0.113,
+   "page": "https://kie.ai/nano-banana-2-1"
+  },
+  {
+   "desc": "nano-banana-2-1, 2K",
+   "kind": "image",
+   "models": [
+    "nano-banana-2-1"
+   ],
+   "credits": 6.0,
+   "unit": "per image",
+   "usd": 0.03,
+   "fal_usd": 0.0504,
+   "page": "https://kie.ai/nano-banana-2-1"
+  },
+  {
+   "desc": "nano-banana-2-1, 1K",
+   "kind": "image",
+   "models": [
+    "nano-banana-2-1"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": 0.0336,
+   "page": "https://kie.ai/nano-banana-2-1"
+  },
+  {
+   "desc": "seedream 5 Flash, layer-decomposition, 2K",
+   "kind": "image",
+   "models": [
+    "seedream/5-flash-layer-decomposition"
+   ],
+   "credits": 3.24,
+   "unit": "per image",
+   "usd": 0.0162,
+   "fal_usd": 0.018,
+   "page": "https://kie.ai/seedream-5-0-flash?model=seedream%2F5-flash-layer-decomposition"
+  },
+  {
+   "desc": "seedream 5 Flash, layer-decomposition, 1.5K",
+   "kind": "image",
+   "models": [
+    "seedream/5-flash-layer-decomposition"
+   ],
+   "credits": 3.24,
+   "unit": "per image",
+   "usd": 0.0162,
+   "fal_usd": 0.018,
+   "page": "https://kie.ai/seedream-5-0-flash?model=seedream%2F5-flash-layer-decomposition"
+  },
+  {
+   "desc": "seedream 5 Flash, layer-decomposition, 1K",
+   "kind": "image",
+   "models": [
+    "seedream/5-flash-layer-decomposition"
+   ],
+   "credits": 3.24,
+   "unit": "per image",
+   "usd": 0.0162,
+   "fal_usd": 0.018,
+   "page": "https://kie.ai/seedream-5-0-flash?model=seedream%2F5-flash-layer-decomposition"
+  },
+  {
+   "desc": "seedream 5 Flash, Text to image, 2K",
+   "kind": "image",
+   "models": [
+    "seedream/5-flash-text-to-image"
+   ],
+   "credits": 3.24,
+   "unit": "per image",
+   "usd": 0.0162,
+   "fal_usd": 0.018,
+   "page": "https://kie.ai/seedream-5-0-flash?model=seedream%2F5-flash-text-to-image"
+  },
+  {
+   "desc": "seedream 5 Flash, Text to image, 1.5K",
+   "kind": "image",
+   "models": [
+    "seedream/5-flash-text-to-image"
+   ],
+   "credits": 3.24,
+   "unit": "per image",
+   "usd": 0.0162,
+   "fal_usd": 0.018,
+   "page": "https://kie.ai/seedream-5-0-flash?model=seedream%2F5-flash-text-to-image"
+  },
+  {
+   "desc": "seedream 5 Flash, Text to image, 1K",
+   "kind": "image",
+   "models": [
+    "seedream/5-flash-text-to-image"
+   ],
+   "credits": 3.24,
+   "unit": "per image",
+   "usd": 0.0162,
+   "fal_usd": 0.018,
+   "page": "https://kie.ai/seedream-5-0-flash?model=seedream%2F5-flash-text-to-image"
+  },
+  {
+   "desc": "seedream 5 Flash, Image to image, 2K",
+   "kind": "image",
+   "models": [
+    "seedream/5-flash-image-to-image"
+   ],
+   "credits": 3.24,
+   "unit": "per image",
+   "usd": 0.0162,
+   "fal_usd": 0.018,
+   "page": "https://kie.ai/seedream-5-0-flash?model=seedream%2F5-flash-image-to-image"
+  },
+  {
+   "desc": "seedream 5 Flash, Image to image, 1.5K",
+   "kind": "image",
+   "models": [
+    "seedream/5-flash-image-to-image"
+   ],
+   "credits": 3.24,
+   "unit": "per image",
+   "usd": 0.0162,
+   "fal_usd": 0.018,
+   "page": "https://kie.ai/seedream-5-0-flash?model=seedream%2F5-flash-image-to-image"
+  },
+  {
+   "desc": "seedream 5 Flash, Image to image, 1K",
+   "kind": "image",
+   "models": [
+    "seedream/5-flash-image-to-image"
+   ],
+   "credits": 3.24,
+   "unit": "per image",
+   "usd": 0.0162,
+   "fal_usd": 0.018,
+   "page": "https://kie.ai/seedream-5-0-flash?model=seedream%2F5-flash-image-to-image"
+  },
+  {
+   "desc": "Qwen-Image-2.1, image to image, 2K",
+   "kind": "image",
+   "models": [
+    "qwen2-1/image-to-image"
+   ],
+   "credits": 8.0,
+   "unit": "per image",
+   "usd": 0.04,
+   "fal_usd": null,
+   "page": "https://kie.ai/qwen-image-2.1?model=qwen2-1%2Fimage-to-image"
+  },
+  {
+   "desc": "Qwen-Image-2.1, image to image, 1K",
+   "kind": "image",
+   "models": [
+    "qwen2-1/image-to-image"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": null,
+   "page": "https://kie.ai/qwen-image-2.1?model=qwen2-1%2Fimage-to-image"
+  },
+  {
+   "desc": "Qwen-Image-2.1, text to image, 2K",
+   "kind": "image",
+   "models": [
+    "qwen2-1/text-to-image",
+    "qwen2-1/image-to-image"
+   ],
+   "credits": 8.0,
+   "unit": "per image",
+   "usd": 0.04,
+   "fal_usd": null,
+   "page": "https://kie.ai/qwen-image-2.1"
+  },
+  {
+   "desc": "Qwen-Image-2.1, text to image, 1K",
+   "kind": "image",
+   "models": [
+    "qwen2-1/text-to-image",
+    "qwen2-1/image-to-image"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": null,
+   "page": "https://kie.ai/qwen-image-2.1"
+  },
+  {
+   "desc": "gpt-image-2-5-sunburst, image-to-image, 4K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-sunburst-image-to-image"
+   ],
+   "credits": 16.0,
+   "unit": "per image",
+   "usd": 0.08,
+   "fal_usd": 0.1779,
+   "page": "https://kie.ai/gpt-image-2-5?model=gpt-image-2-5-sunburst-image-to-image"
+  },
+  {
+   "desc": "gpt-image-2-5-sunburst, image-to-image, 2K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-sunburst-image-to-image"
+   ],
+   "credits": 10.0,
+   "unit": "per image",
+   "usd": 0.05,
+   "fal_usd": 0.107,
+   "page": "https://kie.ai/gpt-image-2-5?model=gpt-image-2-5-sunburst-image-to-image"
+  },
+  {
+   "desc": "gpt-image-2-5-sunburst, image-to-image, 1K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-sunburst-image-to-image"
+   ],
+   "credits": 6.0,
+   "unit": "per image",
+   "usd": 0.03,
+   "fal_usd": 0.0527,
+   "page": "https://kie.ai/gpt-image-2-5?model=gpt-image-2-5-sunburst-image-to-image"
+  },
+  {
+   "desc": "gpt-image-2-5-sunburst, text-to-image, 4K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-sunburst-text-to-image"
+   ],
+   "credits": 16.0,
+   "unit": "per image",
+   "usd": 0.08,
+   "fal_usd": 0.1779,
+   "page": "https://kie.ai/gpt-image-2-5?model=gpt-image-2-5-sunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-5-sunburst, text-to-image, 2K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-sunburst-text-to-image"
+   ],
+   "credits": 10.0,
+   "unit": "per image",
+   "usd": 0.05,
+   "fal_usd": 0.107,
+   "page": "https://kie.ai/gpt-image-2-5?model=gpt-image-2-5-sunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-5-sunburst, text-to-image, 1K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-sunburst-text-to-image"
+   ],
+   "credits": 6.0,
+   "unit": "per image",
+   "usd": 0.03,
+   "fal_usd": 0.0527,
+   "page": "https://kie.ai/gpt-image-2-5?model=gpt-image-2-5-sunburst-text-to-image"
+  },
+  {
+   "desc": "gpt-image-2-5-flare, image-to-image, 4K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-flare-text-to-image",
+    "gpt-image-2-5-flare-image-to-image",
+    "gpt-image-2-5-sunburst-text-to-image",
+    "gpt-image-2-5-sunburst-image-to-image"
+   ],
+   "credits": 16.0,
+   "unit": "per image",
+   "usd": 0.08,
+   "fal_usd": 0.1779,
+   "page": "https://kie.ai/gpt-image-2-5"
+  },
+  {
+   "desc": "gpt-image-2-5-flare, image-to-image, 2K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-flare-text-to-image",
+    "gpt-image-2-5-flare-image-to-image",
+    "gpt-image-2-5-sunburst-text-to-image",
+    "gpt-image-2-5-sunburst-image-to-image"
+   ],
+   "credits": 10.0,
+   "unit": "per image",
+   "usd": 0.05,
+   "fal_usd": 0.107,
+   "page": "https://kie.ai/gpt-image-2-5"
+  },
+  {
+   "desc": "gpt-image-2-5-flare, image-to-image, 1K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-flare-text-to-image",
+    "gpt-image-2-5-flare-image-to-image",
+    "gpt-image-2-5-sunburst-text-to-image",
+    "gpt-image-2-5-sunburst-image-to-image"
+   ],
+   "credits": 6.0,
+   "unit": "per image",
+   "usd": 0.03,
+   "fal_usd": 0.0527,
+   "page": "https://kie.ai/gpt-image-2-5"
+  },
+  {
+   "desc": "gpt-image-2-5-flare, text-to-image, 4K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-flare-text-to-image",
+    "gpt-image-2-5-flare-image-to-image",
+    "gpt-image-2-5-sunburst-text-to-image",
+    "gpt-image-2-5-sunburst-image-to-image"
+   ],
+   "credits": 16.0,
+   "unit": "per image",
+   "usd": 0.08,
+   "fal_usd": 0.1779,
+   "page": "https://kie.ai/gpt-image-2-5"
+  },
+  {
+   "desc": "gpt-image-2-5-flare, text-to-image, 2K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-flare-text-to-image",
+    "gpt-image-2-5-flare-image-to-image",
+    "gpt-image-2-5-sunburst-text-to-image",
+    "gpt-image-2-5-sunburst-image-to-image"
+   ],
+   "credits": 10.0,
+   "unit": "per image",
+   "usd": 0.05,
+   "fal_usd": 0.107,
+   "page": "https://kie.ai/gpt-image-2-5"
+  },
+  {
+   "desc": "gpt-image-2-5-flare, text-to-image, 1K",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-5-flare-text-to-image",
+    "gpt-image-2-5-flare-image-to-image",
+    "gpt-image-2-5-sunburst-text-to-image",
+    "gpt-image-2-5-sunburst-image-to-image"
+   ],
+   "credits": 6.0,
+   "unit": "per image",
+   "usd": 0.03,
+   "fal_usd": 0.0527,
+   "page": "https://kie.ai/gpt-image-2-5"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 360p with video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 168.0,
+   "unit": "per video",
+   "usd": 0.84,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 720p with video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 168.0,
+   "unit": "per video",
+   "usd": 0.84,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 1080p with video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 168.0,
+   "unit": "per video",
+   "usd": 0.84,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 10s 360p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 126.0,
+   "unit": "per video",
+   "usd": 0.63,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 10s 720p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 126.0,
+   "unit": "per video",
+   "usd": 0.63,
+   "fal_usd": 1.0136,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 10s 1080p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 126.0,
+   "unit": "per video",
+   "usd": 0.63,
+   "fal_usd": 1.5204,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 4k with video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 252.0,
+   "unit": "per video",
+   "usd": 1.26,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 10s 4k no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 210.0,
+   "unit": "per video",
+   "usd": 1.05,
+   "fal_usd": 3.0408,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 8s 360p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 105.0,
+   "unit": "per video",
+   "usd": 0.525,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 8s 720p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 105.0,
+   "unit": "per video",
+   "usd": 0.525,
+   "fal_usd": 0.8109,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 8s 1080p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 105.0,
+   "unit": "per video",
+   "usd": 0.525,
+   "fal_usd": 1.2163,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 8s 4k no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 189.0,
+   "unit": "per video",
+   "usd": 0.945,
+   "fal_usd": 2.4326,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 6s 360p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 84.0,
+   "unit": "per video",
+   "usd": 0.42,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 6s 720p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 84.0,
+   "unit": "per video",
+   "usd": 0.42,
+   "fal_usd": 0.6082,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 6s 1080p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 84.0,
+   "unit": "per video",
+   "usd": 0.42,
+   "fal_usd": 0.9122,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 6s 4k no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 168.0,
+   "unit": "per video",
+   "usd": 0.84,
+   "fal_usd": 1.8245,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 4s 360p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 63.0,
+   "unit": "per video",
+   "usd": 0.315,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 4s 720p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 63.0,
+   "unit": "per video",
+   "usd": 0.315,
+   "fal_usd": 0.4054,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 4s 1080p no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 63.0,
+   "unit": "per video",
+   "usd": 0.315,
+   "fal_usd": 0.6082,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "google/gemini-omni-flash-1-1, video, 4s 4k no video input",
+   "kind": "video",
+   "models": [
+    "google/gemini-omni-flash-1-1"
+   ],
+   "credits": 147.0,
+   "unit": "per video",
+   "usd": 0.735,
+   "fal_usd": 1.2163,
+   "page": "https://kie.ai/gemini-omni-1-1-flash"
+  },
+  {
+   "desc": "wan3.0 video prime, 1080p, video",
+   "kind": "video",
+   "models": [
+    "wan/3-0-video-prime"
+   ],
+   "credits": 50.4,
+   "unit": "per second",
+   "usd": 0.252,
+   "fal_usd": 0.28,
+   "page": "https://kie.ai/wan3.0-video-prime"
+  },
+  {
+   "desc": "wan3.0 video prime, 720p, video",
+   "kind": "video",
+   "models": [
+    "wan/3-0-video-prime"
+   ],
+   "credits": 25.2,
+   "unit": "per second",
+   "usd": 0.126,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/wan3.0-video-prime"
+  },
+  {
+   "desc": "wan3.0 video prime, 480p, video",
+   "kind": "video",
+   "models": [
+    "wan/3-0-video-prime"
+   ],
+   "credits": 12.2,
+   "unit": "per second",
+   "usd": 0.0612,
+   "fal_usd": 0.068,
+   "page": "https://kie.ai/wan3.0-video-prime"
+  },
+  {
+   "desc": "wan 3.0 video, 1080p, video",
+   "kind": "video",
+   "models": [
+    "wan/3-0-video"
+   ],
+   "credits": 32.0,
+   "unit": "per second",
+   "usd": 0.16,
+   "fal_usd": 0.2,
+   "page": "https://kie.ai/wan3.0-video"
+  },
+  {
+   "desc": "wan 3.0 video, 720p, video",
+   "kind": "video",
+   "models": [
+    "wan/3-0-video"
+   ],
+   "credits": 16.0,
+   "unit": "per second",
+   "usd": 0.08,
+   "fal_usd": 0.1125,
+   "page": "https://kie.ai/wan3.0-video"
+  },
+  {
+   "desc": "wan 3.0 video, 480p, video",
+   "kind": "video",
+   "models": [
+    "wan/3-0-video"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": 0.05,
+   "page": "https://kie.ai/wan3.0-video"
+  },
+  {
+   "desc": "pixverse-v6, transition, 1080p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/transition"
+   ],
+   "credits": 18.4,
+   "unit": "per second",
+   "usd": 0.092,
+   "fal_usd": 0.115,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Ftransition"
+  },
+  {
+   "desc": "pixverse-v6, transition, 1080p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/transition"
+   ],
+   "credits": 14.4,
+   "unit": "per second",
+   "usd": 0.072,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Ftransition"
+  },
+  {
+   "desc": "pixverse-v6, transition, 720p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/transition"
+   ],
+   "credits": 9.6,
+   "unit": "per second",
+   "usd": 0.048,
+   "fal_usd": 0.06,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Ftransition"
+  },
+  {
+   "desc": "pixverse-v6, transition, 720p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/transition"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Ftransition"
+  },
+  {
+   "desc": "pixverse-v6, transition, 540p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/transition"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Ftransition"
+  },
+  {
+   "desc": "pixverse-v6, transition, 540p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/transition"
+   ],
+   "credits": 5.6,
+   "unit": "per second",
+   "usd": 0.028,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Ftransition"
+  },
+  {
+   "desc": "pixverse-v6, transition, 360p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/transition"
+   ],
+   "credits": 5.6,
+   "unit": "per second",
+   "usd": 0.028,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Ftransition"
+  },
+  {
+   "desc": "pixverse-v6, transition, 360p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/transition"
+   ],
+   "credits": 4.0,
+   "unit": "per second",
+   "usd": 0.02,
+   "fal_usd": 0.025,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Ftransition"
+  },
+  {
+   "desc": "pixverse-v6, Extend, 1080p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/extend"
+   ],
+   "credits": 18.4,
+   "unit": "per second",
+   "usd": 0.092,
+   "fal_usd": 0.115,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fextend"
+  },
+  {
+   "desc": "pixverse-v6, Extend, 1080p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/extend"
+   ],
+   "credits": 14.4,
+   "unit": "per second",
+   "usd": 0.072,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fextend"
+  },
+  {
+   "desc": "pixverse-v6, Extend, 720p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/extend"
+   ],
+   "credits": 9.6,
+   "unit": "per second",
+   "usd": 0.048,
+   "fal_usd": 0.06,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fextend"
+  },
+  {
+   "desc": "pixverse-v6, Extend, 720p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/extend"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fextend"
+  },
+  {
+   "desc": "pixverse-v6, Extend, 540p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/extend"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fextend"
+  },
+  {
+   "desc": "pixverse-v6, Extend, 540p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/extend"
+   ],
+   "credits": 5.6,
+   "unit": "per second",
+   "usd": 0.028,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fextend"
+  },
+  {
+   "desc": "pixverse-v6, Extend, 360p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/extend"
+   ],
+   "credits": 5.6,
+   "unit": "per second",
+   "usd": 0.028,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fextend"
+  },
+  {
+   "desc": "pixverse-v6, Extend, 360p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/extend"
+   ],
+   "credits": 4.0,
+   "unit": "per second",
+   "usd": 0.02,
+   "fal_usd": 0.025,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fextend"
+  },
+  {
+   "desc": "pixverse-v6, Reference To Video, 1080p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/reference-to-video"
+   ],
+   "credits": 18.4,
+   "unit": "per second",
+   "usd": 0.092,
+   "fal_usd": 0.115,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Freference-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Reference To Video, 1080p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/reference-to-video"
+   ],
+   "credits": 14.4,
+   "unit": "per second",
+   "usd": 0.072,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Freference-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Reference To Video, 720p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/reference-to-video"
+   ],
+   "credits": 9.6,
+   "unit": "per second",
+   "usd": 0.048,
+   "fal_usd": 0.06,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Freference-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Reference To Video, 720p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/reference-to-video"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Freference-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Reference To Video, 540p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/reference-to-video"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Freference-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Reference To Video, 540p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/reference-to-video"
+   ],
+   "credits": 5.6,
+   "unit": "per second",
+   "usd": 0.028,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Freference-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Reference To Video, 360p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/reference-to-video"
+   ],
+   "credits": 5.6,
+   "unit": "per second",
+   "usd": 0.028,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Freference-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Reference To Video, 360p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/reference-to-video"
+   ],
+   "credits": 4.0,
+   "unit": "per second",
+   "usd": 0.02,
+   "fal_usd": 0.025,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Freference-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Text /Image to Video, 1080p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/image-to-video",
+    "pixverse-v6/text-to-video"
+   ],
+   "credits": 18.4,
+   "unit": "per second",
+   "usd": 0.092,
+   "fal_usd": 0.115,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Text /Image to Video, 1080p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/image-to-video",
+    "pixverse-v6/text-to-video"
+   ],
+   "credits": 14.4,
+   "unit": "per second",
+   "usd": 0.072,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Text /Image to Video, 720p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/image-to-video",
+    "pixverse-v6/text-to-video"
+   ],
+   "credits": 9.6,
+   "unit": "per second",
+   "usd": 0.048,
+   "fal_usd": 0.06,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Text /Image to Video, 720p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/image-to-video",
+    "pixverse-v6/text-to-video"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Text /Image to Video, 540p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/image-to-video",
+    "pixverse-v6/text-to-video"
+   ],
+   "credits": 7.2,
+   "unit": "per second",
+   "usd": 0.036,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Text /Image to Video, 540p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/image-to-video",
+    "pixverse-v6/text-to-video"
+   ],
+   "credits": 5.6,
+   "unit": "per second",
+   "usd": 0.028,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Text /Image to Video, 360p(with audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/image-to-video",
+    "pixverse-v6/text-to-video"
+   ],
+   "credits": 5.6,
+   "unit": "per second",
+   "usd": 0.028,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fimage-to-video"
+  },
+  {
+   "desc": "pixverse-v6, Text /Image to Video, 360p(no audio)",
+   "kind": "video",
+   "models": [
+    "pixverse-v6/image-to-video",
+    "pixverse-v6/text-to-video"
+   ],
+   "credits": 4.0,
+   "unit": "per second",
+   "usd": 0.02,
+   "fal_usd": 0.025,
+   "page": "https://kie.ai/pixverse-v6?model=pixverse-v6%2Fimage-to-video"
+  },
+  {
+   "desc": "grok-imagine-image-2-0, segment-map",
+   "kind": "image",
+   "models": [
+    "grok-imagine-image-2-0/segment-map"
+   ],
+   "credits": 0.0,
+   "unit": "per image",
+   "usd": 0.0,
+   "fal_usd": null,
+   "page": "https://kie.ai/grok-imagine-image-2?model=grok-imagine-image-2-0%2Fsegment-map"
+  },
+  {
+   "desc": "grok-imagine-image-2-0, segment-edit",
+   "kind": "image",
+   "models": [
+    "grok-imagine-image-2-0/segment-edit"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": 0.06,
+   "page": "https://kie.ai/grok-imagine-image-2?model=grok-imagine-image-2-0%2Fsegment-edit"
+  },
+  {
+   "desc": "grok-imagine-image-2-0, Text to Image",
+   "kind": "image",
+   "models": [
+    "grok-imagine-image-2-0/text-to-image"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": 0.06,
+   "page": "https://kie.ai/grok-imagine-image-2?model=grok-imagine-image-2-0%2Ftext-to-image"
+  },
+  {
+   "desc": "grok-imagine-image-2-0, Image Edit",
+   "kind": "image",
+   "models": [
+    "grok-imagine-image-2-0/image-edit"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": 0.06,
+   "page": "https://kie.ai/grok-imagine-image-2?model=grok-imagine-image-2-0%2Fimage-edit"
+  },
+  {
+   "desc": "bytedance/seedance-2-5, 4K with video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5"
+   ],
+   "credits": 155.0,
+   "unit": "per second",
+   "usd": 0.775,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5"
+  },
+  {
+   "desc": "bytedance/seedance-2-5, 4K no video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5"
+   ],
+   "credits": 251.0,
+   "unit": "per second",
+   "usd": 1.255,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5"
+  },
+  {
+   "desc": "bytedance/seedance-2-5, 1080p with video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5"
+   ],
+   "credits": 95.0,
+   "unit": "per second",
+   "usd": 0.475,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5"
+  },
+  {
+   "desc": "bytedance/seedance-2-5, 1080p no video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5"
+   ],
+   "credits": 158.0,
+   "unit": "per second",
+   "usd": 0.79,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5"
+  },
+  {
+   "desc": "bytedance/seedance-2-5, 720p with video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5"
+   ],
+   "credits": 38.0,
+   "unit": "per second",
+   "usd": 0.19,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5"
+  },
+  {
+   "desc": "bytedance/seedance-2-5, 720p no video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5"
+   ],
+   "credits": 63.0,
+   "unit": "per second",
+   "usd": 0.315,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5"
+  },
+  {
+   "desc": "bytedance/seedance-2-5, 480p with video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5"
+   ],
+   "credits": 17.0,
+   "unit": "per second",
+   "usd": 0.085,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5"
+  },
+  {
+   "desc": "bytedance/seedance-2-5, 480p no video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-5"
+   ],
+   "credits": 28.0,
+   "unit": "per second",
+   "usd": 0.14,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-5"
+  },
+  {
+   "desc": "Qwen image 3.0 Pro, output, 2K",
+   "kind": "image",
+   "models": [
+    "qwen3/pro-image-to-image"
+   ],
+   "credits": 12.0,
+   "unit": "per image",
+   "usd": 0.06,
+   "fal_usd": 0.075,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Fpro-image-to-image"
+  },
+  {
+   "desc": "Qwen image 3.0 Pro, output, 1K",
+   "kind": "image",
+   "models": [
+    "qwen3/pro-image-to-image"
+   ],
+   "credits": 6.4,
+   "unit": "per image",
+   "usd": 0.032,
+   "fal_usd": 0.04,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Fpro-image-to-image"
+  },
+  {
+   "desc": "Qwen image 3.0 Pro, input, 2K",
+   "kind": "image",
+   "models": [
+    "qwen3/pro-image-to-image"
+   ],
+   "credits": 0.5,
+   "unit": "per image",
+   "usd": 0.0025,
+   "fal_usd": 0.003,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Fpro-image-to-image"
+  },
+  {
+   "desc": "Qwen image 3.0 Pro, input, 1K",
+   "kind": "image",
+   "models": [
+    "qwen3/pro-image-to-image"
+   ],
+   "credits": 0.5,
+   "unit": "per image",
+   "usd": 0.0025,
+   "fal_usd": 0.003,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Fpro-image-to-image"
+  },
+  {
+   "desc": "Qwen image 3.0 Pro, text to image, 2K",
+   "kind": "image",
+   "models": [
+    "qwen3/pro-text-to-image"
+   ],
+   "credits": 12.0,
+   "unit": "per image",
+   "usd": 0.06,
+   "fal_usd": 0.075,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Fpro-text-to-image"
+  },
+  {
+   "desc": "Qwen image 3.0 Pro, text to image, 1K",
+   "kind": "image",
+   "models": [
+    "qwen3/pro-text-to-image"
+   ],
+   "credits": 6.4,
+   "unit": "per image",
+   "usd": 0.032,
+   "fal_usd": 0.04,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Fpro-text-to-image"
+  },
+  {
+   "desc": "Qwen image 3.0, output, 2K",
+   "kind": "image",
+   "models": [
+    "qwen3/image-to-image"
+   ],
+   "credits": 4.8,
+   "unit": "per image",
+   "usd": 0.024,
+   "fal_usd": 0.03,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Fimage-to-image"
+  },
+  {
+   "desc": "Qwen image 3.0, output, 1K",
+   "kind": "image",
+   "models": [
+    "qwen3/image-to-image"
+   ],
+   "credits": 4.8,
+   "unit": "per image",
+   "usd": 0.024,
+   "fal_usd": 0.03,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Fimage-to-image"
+  },
+  {
+   "desc": "Qwen image 3.0, input, 2K",
+   "kind": "image",
+   "models": [
+    "qwen3/image-to-image"
+   ],
+   "credits": 0.5,
+   "unit": "per image",
+   "usd": 0.0025,
+   "fal_usd": 0.003,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Fimage-to-image"
+  },
+  {
+   "desc": "Qwen image 3.0, input, 1K",
+   "kind": "image",
+   "models": [
+    "qwen3/image-to-image"
+   ],
+   "credits": 0.5,
+   "unit": "per image",
+   "usd": 0.0025,
+   "fal_usd": 0.003,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Fimage-to-image"
+  },
+  {
+   "desc": "Qwen image 3.0, text to image, 2K",
+   "kind": "image",
+   "models": [
+    "qwen3/text-to-image"
+   ],
+   "credits": 4.8,
+   "unit": "per image",
+   "usd": 0.024,
+   "fal_usd": 0.03,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Ftext-to-image"
+  },
+  {
+   "desc": "Qwen image 3.0, text to image, 1K",
+   "kind": "image",
+   "models": [
+    "qwen3/text-to-image"
+   ],
+   "credits": 4.8,
+   "unit": "per image",
+   "usd": 0.024,
+   "fal_usd": 0.03,
+   "page": "https://kie.ai/qwen-image-3?model=qwen3%2Ftext-to-image"
+  },
+  {
+   "desc": "MiniMax H3, video input, 768p",
+   "kind": "video",
+   "models": [
+    "minimax-h3/text-to-video",
+    "minimax-h3/image-to-video",
+    "minimax-h3/reference-to-video"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/minimax-h3"
+  },
+  {
+   "desc": "MiniMax H3, reference to video, 768p",
+   "kind": "video",
+   "models": [
+    "minimax-h3/reference-to-video"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/minimax-h3?model=minimax-h3%2Freference-to-video"
+  },
+  {
+   "desc": "MiniMax H3, image to video, 768p",
+   "kind": "video",
+   "models": [
+    "minimax-h3/image-to-video"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/minimax-h3?model=minimax-h3%2Fimage-to-video"
+  },
+  {
+   "desc": "MiniMax H3, text to video, 768p",
+   "kind": "video",
+   "models": [
+    "minimax-h3/text-to-video"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/minimax-h3?model=minimax-h3%2Ftext-to-video"
+  },
+  {
+   "desc": "MiniMax H3, text to video, 2K",
+   "kind": "video",
+   "models": [
+    "minimax-h3/text-to-video"
+   ],
+   "credits": 13.0,
+   "unit": "per second",
+   "usd": 0.065,
+   "fal_usd": 0.13,
+   "page": "https://kie.ai/minimax-h3?model=minimax-h3%2Ftext-to-video"
+  },
+  {
+   "desc": "MiniMax H3, image to video, 2K",
+   "kind": "video",
+   "models": [
+    "minimax-h3/image-to-video"
+   ],
+   "credits": 13.0,
+   "unit": "per second",
+   "usd": 0.065,
+   "fal_usd": 0.13,
+   "page": "https://kie.ai/minimax-h3?model=minimax-h3%2Fimage-to-video"
+  },
+  {
+   "desc": "MiniMax H3, reference to video, 2K",
+   "kind": "video",
+   "models": [
+    "minimax-h3/reference-to-video"
+   ],
+   "credits": 13.0,
+   "unit": "per second",
+   "usd": 0.065,
+   "fal_usd": 0.13,
+   "page": "https://kie.ai/minimax-h3?model=minimax-h3%2Freference-to-video"
+  },
+  {
+   "desc": "MiniMax H3, video input, 2k",
+   "kind": "video",
+   "models": [
+    "minimax-h3/text-to-video",
+    "minimax-h3/image-to-video",
+    "minimax-h3/reference-to-video"
+   ],
+   "credits": 13.0,
+   "unit": "per second",
+   "usd": 0.065,
+   "fal_usd": 0.13,
+   "page": "https://kie.ai/minimax-h3"
+  },
+  {
+   "desc": "MiniMax H3, image input, 768p, 2k",
+   "kind": "video",
+   "models": [
+    "minimax-h3/text-to-video",
+    "minimax-h3/image-to-video",
+    "minimax-h3/reference-to-video"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": 0.04,
+   "page": "https://kie.ai/minimax-h3"
+  },
+  {
+   "desc": "seedream 5 Pro, Layer Decomposition, 2K",
+   "kind": "image",
+   "models": [
+    "seedream/5-pro-layer-decomposition"
+   ],
+   "credits": 14.0,
+   "unit": "per image",
+   "usd": 0.07,
+   "fal_usd": 0.135,
+   "page": "https://kie.ai/seedream-5-0-pro?model=seedream%2F5-pro-layer-decomposition"
+  },
+  {
+   "desc": "seedream 5 Pro, Layer Decomposition, 1.5K",
+   "kind": "image",
+   "models": [
+    "seedream/5-pro-layer-decomposition"
+   ],
+   "credits": 7.0,
+   "unit": "per image",
+   "usd": 0.035,
+   "fal_usd": 0.0675,
+   "page": "https://kie.ai/seedream-5-0-pro?model=seedream%2F5-pro-layer-decomposition"
+  },
+  {
+   "desc": "seedream 5 Pro, Layer Decomposition, 1K",
+   "kind": "image",
+   "models": [
+    "seedream/5-pro-layer-decomposition"
+   ],
+   "credits": 7.0,
+   "unit": "per image",
+   "usd": 0.035,
+   "fal_usd": 0.0675,
+   "page": "https://kie.ai/seedream-5-0-pro?model=seedream%2F5-pro-layer-decomposition"
+  },
+  {
+   "desc": "seedream 5 Pro, input image, First image free",
+   "kind": "image",
+   "models": [
+    "seedream/5-pro-image-to-image"
+   ],
+   "credits": 0.5,
+   "unit": "per image",
+   "usd": 0.0025,
+   "fal_usd": 0.003,
+   "page": "https://kie.ai/seedream-5-0-pro?model=seedream%2F5-pro-image-to-image"
+  },
+  {
+   "desc": "seedream 5 Pro, text-to-image, 2K",
+   "kind": "image",
+   "models": [
+    "seedream/5-pro-text-to-image"
+   ],
+   "credits": 14.0,
+   "unit": "per image",
+   "usd": 0.07,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/seedream-5-0-pro?model=seedream%2F5-pro-text-to-image"
+  },
+  {
+   "desc": "seedream 5 Pro, text-to-image, 1K",
+   "kind": "image",
+   "models": [
+    "seedream/5-pro-text-to-image"
+   ],
+   "credits": 7.0,
+   "unit": "per image",
+   "usd": 0.035,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/seedream-5-0-pro?model=seedream%2F5-pro-text-to-image"
+  },
+  {
+   "desc": "seedream 5 Pro, image-to-image, 2K",
+   "kind": "image",
+   "models": [
+    "seedream/5-pro-text-to-image",
+    "seedream/5-pro-image-to-image"
+   ],
+   "credits": 14.0,
+   "unit": "per image",
+   "usd": 0.07,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/seedream-5-0-pro"
+  },
+  {
+   "desc": "seedream 5 Pro, image-to-image, 1K",
+   "kind": "image",
+   "models": [
+    "seedream/5-pro-text-to-image",
+    "seedream/5-pro-image-to-image"
+   ],
+   "credits": 7.0,
+   "unit": "per image",
+   "usd": 0.035,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/seedream-5-0-pro"
+  },
+  {
+   "desc": "nano-banana-2-lite, 1k",
+   "kind": "image",
+   "models": [
+    "nano-banana-2-lite"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": 0.0336,
+   "page": "https://kie.ai/nano-banana-2-lite"
+  },
+  {
+   "desc": "bytedance/seedance-2-mini, 720P no video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-mini"
+   ],
+   "credits": 8.2,
+   "unit": "per second",
+   "usd": 0.041,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0-mini"
+  },
+  {
+   "desc": "bytedance/seedance-2-mini, 720P with video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-mini"
+   ],
+   "credits": 5.0,
+   "unit": "per second",
+   "usd": 0.025,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0-mini"
+  },
+  {
+   "desc": "bytedance/seedance-2-mini, 480P no video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-mini"
+   ],
+   "credits": 3.8,
+   "unit": "per second",
+   "usd": 0.019,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0-mini"
+  },
+  {
+   "desc": "bytedance/seedance-2-mini, 480P with video",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-mini"
+   ],
+   "credits": 2.4,
+   "unit": "per second",
+   "usd": 0.012,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0-mini"
+  },
+  {
+   "desc": "HappyHorse-1.1, image-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "happyhorse-1-1/image-to-video"
+   ],
+   "credits": 29.0,
+   "unit": "per second",
+   "usd": 0.145,
+   "fal_usd": 0.18,
+   "page": "https://kie.ai/happyhorse-1-1?model=happyhorse-1-1%2Fimage-to-video"
+  },
+  {
+   "desc": "HappyHorse-1.1, image-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "happyhorse-1-1/image-to-video"
+   ],
+   "credits": 22.5,
+   "unit": "per second",
+   "usd": 0.1125,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/happyhorse-1-1?model=happyhorse-1-1%2Fimage-to-video"
+  },
+  {
+   "desc": "HappyHorse-1.1, text-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "happyhorse-1-1/text-to-video"
+   ],
+   "credits": 29.0,
+   "unit": "per second",
+   "usd": 0.145,
+   "fal_usd": 0.18,
+   "page": "https://kie.ai/happyhorse-1-1?model=happyhorse-1-1%2Ftext-to-video"
+  },
+  {
+   "desc": "HappyHorse-1.1, text-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "happyhorse-1-1/text-to-video"
+   ],
+   "credits": 22.5,
+   "unit": "per second",
+   "usd": 0.1125,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/happyhorse-1-1?model=happyhorse-1-1%2Ftext-to-video"
+  },
+  {
+   "desc": "HappyHorse-1.1, reference-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "happyhorse-1-1/reference-to-video"
+   ],
+   "credits": 29.0,
+   "unit": "per second",
+   "usd": 0.145,
+   "fal_usd": 0.18,
+   "page": "https://kie.ai/happyhorse-1-1?model=happyhorse-1-1%2Freference-to-video"
+  },
+  {
+   "desc": "HappyHorse-1.1, reference-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "happyhorse-1-1/reference-to-video"
+   ],
+   "credits": 22.5,
+   "unit": "per second",
+   "usd": 0.1125,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/happyhorse-1-1?model=happyhorse-1-1%2Freference-to-video"
+  },
+  {
+   "desc": "kling 3.0 turbo, image-to-video, 1080P",
+   "kind": "video",
+   "models": [
+    "kling/v3-turbo-image-to-video",
+    "kling/v3-turbo-text-to-video"
+   ],
+   "credits": 25.2,
+   "unit": "per second",
+   "usd": 0.126,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/kling-3-0-turbo"
+  },
+  {
+   "desc": "kling 3.0 turbo, image-to-video, 720P",
+   "kind": "video",
+   "models": [
+    "kling/v3-turbo-image-to-video",
+    "kling/v3-turbo-text-to-video"
+   ],
+   "credits": 20.2,
+   "unit": "per second",
+   "usd": 0.101,
+   "fal_usd": 0.112,
+   "page": "https://kie.ai/kling-3-0-turbo"
+  },
+  {
+   "desc": "kling 3.0 turbo, text-to-video, 1080P",
+   "kind": "video",
+   "models": [
+    "kling/v3-turbo-image-to-video",
+    "kling/v3-turbo-text-to-video"
+   ],
+   "credits": 25.2,
+   "unit": "per second",
+   "usd": 0.126,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/kling-3-0-turbo"
+  },
+  {
+   "desc": "kling 3.0 turbo, text-to-video, 720P",
+   "kind": "video",
+   "models": [
+    "kling/v3-turbo-image-to-video",
+    "kling/v3-turbo-text-to-video"
+   ],
+   "credits": 20.2,
+   "unit": "per second",
+   "usd": 0.101,
+   "fal_usd": 0.112,
+   "page": "https://kie.ai/kling-3-0-turbo"
+  },
+  {
+   "desc": "volcengine, lip sync",
+   "kind": "video",
+   "models": [
+    "volcengine/video-to-video-lip-sync"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": null,
+   "page": "https://kie.ai/volcengine-video-to-video-lip-sync"
+  },
+  {
+   "desc": "omnihuman-1-5, lip sync",
+   "kind": "video",
+   "models": [
+    "omnihuman-1-5"
+   ],
+   "credits": 27.0,
+   "unit": "per second",
+   "usd": 0.135,
+   "fal_usd": 0.16,
+   "page": "https://kie.ai/omnihuman-1-5?model=omnihuman-1-5"
+  },
+  {
+   "desc": "Kling 3.0, video, with audio-4K",
+   "kind": "video",
+   "models": [
+    "kling-3.0/video"
+   ],
+   "credits": 75.5,
+   "unit": "per second",
+   "usd": 0.3775,
+   "fal_usd": 0.42,
+   "page": "https://kie.ai/kling-3-0"
+  },
+  {
+   "desc": "grok-imagine-video-1-5-preview, 1080p",
+   "kind": "video",
+   "models": [
+    "grok-imagine-video-1-5-preview"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": 0.25,
+   "page": "https://kie.ai/grok-imagine-video-1.5"
+  },
+  {
+   "desc": "grok-imagine-video-1-5-preview, 720p",
+   "kind": "video",
+   "models": [
+    "grok-imagine-video-1-5-preview"
+   ],
+   "credits": 4.5,
+   "unit": "per second",
+   "usd": 0.0225,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/grok-imagine-video-1.5"
+  },
+  {
+   "desc": "grok-imagine-video-1-5-preview, 480p",
+   "kind": "video",
+   "models": [
+    "grok-imagine-video-1-5-preview"
+   ],
+   "credits": 2.4,
+   "unit": "per second",
+   "usd": 0.012,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/grok-imagine-video-1.5"
+  },
+  {
+   "desc": "gemini-omni-video, video, 6s 4k no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 168.0,
+   "unit": "per video",
+   "usd": 0.84,
+   "fal_usd": 1.8245,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 4k with video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 252.0,
+   "unit": "per video",
+   "usd": 1.26,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 1080p with video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 168.0,
+   "unit": "per video",
+   "usd": 0.84,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 720p with video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 168.0,
+   "unit": "per video",
+   "usd": 0.84,
+   "fal_usd": null,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 10s 4k no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 210.0,
+   "unit": "per video",
+   "usd": 1.05,
+   "fal_usd": 3.0408,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 8s 4k no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 189.0,
+   "unit": "per video",
+   "usd": 0.945,
+   "fal_usd": 2.4326,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 4s 4k no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 147.0,
+   "unit": "per video",
+   "usd": 0.735,
+   "fal_usd": 1.2163,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 10s 1080p no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 126.0,
+   "unit": "per video",
+   "usd": 0.63,
+   "fal_usd": 1.5204,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 8s 1080p no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 105.0,
+   "unit": "per video",
+   "usd": 0.525,
+   "fal_usd": 1.2163,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 6s 1080p no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 84.0,
+   "unit": "per video",
+   "usd": 0.42,
+   "fal_usd": 0.9122,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 4s 1080p no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 63.0,
+   "unit": "per video",
+   "usd": 0.315,
+   "fal_usd": 0.6082,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 10s 720p no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 126.0,
+   "unit": "per video",
+   "usd": 0.63,
+   "fal_usd": 1.25,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 8s 720p no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 105.0,
+   "unit": "per video",
+   "usd": 0.525,
+   "fal_usd": 1.0,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 6s 720p no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 84.0,
+   "unit": "per video",
+   "usd": 0.42,
+   "fal_usd": 0.75,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "gemini-omni-video, video, 4s 720p no video input",
+   "kind": "video",
+   "models": [
+    "gemini-omni-video"
+   ],
+   "credits": 63.0,
+   "unit": "per video",
+   "usd": 0.315,
+   "fal_usd": 0.5,
+   "page": "https://kie.ai/gemini-omni"
+  },
+  {
+   "desc": "HappyHorse-1.0, reference-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "happyhorse/reference-to-video"
+   ],
+   "credits": 48.0,
+   "unit": "per second",
+   "usd": 0.24,
+   "fal_usd": 0.28,
+   "page": "https://kie.ai/happyhorse-1-0?model=happyhorse%2Freference-to-video"
+  },
+  {
+   "desc": "HappyHorse-1.0, reference-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "happyhorse/reference-to-video"
+   ],
+   "credits": 28.0,
+   "unit": "per second",
+   "usd": 0.14,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/happyhorse-1-0?model=happyhorse%2Freference-to-video"
+  },
+  {
+   "desc": "HappyHorse-1.0, video-edit, 1080p",
+   "kind": "video",
+   "models": [
+    "happyhorse/video-edit"
+   ],
+   "credits": 48.0,
+   "unit": "per second",
+   "usd": 0.24,
+   "fal_usd": 0.28,
+   "page": "https://kie.ai/happyhorse-1-0?model=happyhorse%2Fvideo-edit"
+  },
+  {
+   "desc": "HappyHorse-1.0, video-edit, 720p",
+   "kind": "video",
+   "models": [
+    "happyhorse/video-edit"
+   ],
+   "credits": 28.0,
+   "unit": "per second",
+   "usd": 0.14,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/happyhorse-1-0?model=happyhorse%2Fvideo-edit"
+  },
+  {
+   "desc": "HappyHorse-1.0, image-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "happyhorse/image-to-video"
+   ],
+   "credits": 48.0,
+   "unit": "per second",
+   "usd": 0.24,
+   "fal_usd": 0.28,
+   "page": "https://kie.ai/happyhorse-1-0?model=happyhorse%2Fimage-to-video"
+  },
+  {
+   "desc": "HappyHorse-1.0, image-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "happyhorse/image-to-video"
+   ],
+   "credits": 28.0,
+   "unit": "per second",
+   "usd": 0.14,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/happyhorse-1-0?model=happyhorse%2Fimage-to-video"
+  },
+  {
+   "desc": "HappyHorse-1.0, text-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "happyhorse/text-to-video"
+   ],
+   "credits": 48.0,
+   "unit": "per second",
+   "usd": 0.24,
+   "fal_usd": 0.28,
+   "page": "https://kie.ai/happyhorse-1-0?model=happyhorse%2Ftext-to-video"
+  },
+  {
+   "desc": "HappyHorse-1.0, text-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "happyhorse/text-to-video"
+   ],
+   "credits": 28.0,
+   "unit": "per second",
+   "usd": 0.14,
+   "fal_usd": 0.14,
+   "page": "https://kie.ai/happyhorse-1-0?model=happyhorse%2Ftext-to-video"
+  },
+  {
+   "desc": "gpt image 2, image-to-image, 4k",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-image-to-image"
+   ],
+   "credits": 16.0,
+   "unit": "per image",
+   "usd": 0.08,
+   "fal_usd": 0.413,
+   "page": "https://kie.ai/gpt-image-2?model=gpt-image-2-image-to-image"
+  },
+  {
+   "desc": "gpt image 2, image-to-image, 2k",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-image-to-image"
+   ],
+   "credits": 10.0,
+   "unit": "per image",
+   "usd": 0.05,
+   "fal_usd": 0.234,
+   "page": "https://kie.ai/gpt-image-2?model=gpt-image-2-image-to-image"
+  },
+  {
+   "desc": "gpt image 2, image-to-image, 1k",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-image-to-image"
+   ],
+   "credits": 6.0,
+   "unit": "per image",
+   "usd": 0.03,
+   "fal_usd": 0.219,
+   "page": "https://kie.ai/gpt-image-2?model=gpt-image-2-image-to-image"
+  },
+  {
+   "desc": "gpt image 2, text-to-image, 4k",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-text-to-image"
+   ],
+   "credits": 16.0,
+   "unit": "per image",
+   "usd": 0.08,
+   "fal_usd": 0.413,
+   "page": "https://kie.ai/gpt-image-2?model=gpt-image-2-text-to-image"
+  },
+  {
+   "desc": "gpt image 2, text-to-image, 2k",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-text-to-image"
+   ],
+   "credits": 10.0,
+   "unit": "per image",
+   "usd": 0.05,
+   "fal_usd": 0.234,
+   "page": "https://kie.ai/gpt-image-2?model=gpt-image-2-text-to-image"
+  },
+  {
+   "desc": "gpt image 2, text-to-image, 1k",
+   "kind": "image",
+   "models": [
+    "gpt-image-2-text-to-image"
+   ],
+   "credits": 6.0,
+   "unit": "per image",
+   "usd": 0.03,
+   "fal_usd": 0.219,
+   "page": "https://kie.ai/gpt-image-2?model=gpt-image-2-text-to-image"
+  },
+  {
+   "desc": "wan 2.7 video, videoedit, 1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-7-videoedit"
+   ],
+   "credits": 24.0,
+   "unit": "per second",
+   "usd": 0.12,
+   "fal_usd": 0.15,
+   "page": "https://kie.ai/wan-2-7-video?model=wan%2F2-7-videoedit"
+  },
+  {
+   "desc": "wan 2.7 video, videoedit, 720p",
+   "kind": "video",
+   "models": [
+    "wan/2-7-videoedit"
+   ],
+   "credits": 16.0,
+   "unit": "per second",
+   "usd": 0.08,
+   "fal_usd": 0.1,
+   "page": "https://kie.ai/wan-2-7-video?model=wan%2F2-7-videoedit"
+  },
+  {
+   "desc": "wan 2.7 video, r2v, 1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-7-r2v"
+   ],
+   "credits": 24.0,
+   "unit": "per second",
+   "usd": 0.12,
+   "fal_usd": 0.15,
+   "page": "https://kie.ai/wan-2-7-video?model=wan%2F2-7-r2v"
+  },
+  {
+   "desc": "wan 2.7 video, r2v, 720p",
+   "kind": "video",
+   "models": [
+    "wan/2-7-r2v"
+   ],
+   "credits": 16.0,
+   "unit": "per second",
+   "usd": 0.08,
+   "fal_usd": 0.1,
+   "page": "https://kie.ai/wan-2-7-video?model=wan%2F2-7-r2v"
+  },
+  {
+   "desc": "wan 2.7 video, image-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-7-image-to-video"
+   ],
+   "credits": 24.0,
+   "unit": "per second",
+   "usd": 0.12,
+   "fal_usd": 0.15,
+   "page": "https://kie.ai/wan-2-7-video?model=wan%2F2-7-image-to-video"
+  },
+  {
+   "desc": "wan 2.7 video, image-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "wan/2-7-image-to-video"
+   ],
+   "credits": 16.0,
+   "unit": "per second",
+   "usd": 0.08,
+   "fal_usd": 0.1,
+   "page": "https://kie.ai/wan-2-7-video?model=wan%2F2-7-image-to-video"
+  },
+  {
+   "desc": "wan 2.7 video, text-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-7-text-to-video"
+   ],
+   "credits": 24.0,
+   "unit": "per second",
+   "usd": 0.12,
+   "fal_usd": 0.15,
+   "page": "https://kie.ai/wan-2-7-video?model=wan%2F2-7-text-to-video"
+  },
+  {
+   "desc": "wan 2.7 video, text-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "wan/2-7-text-to-video"
+   ],
+   "credits": 16.0,
+   "unit": "per second",
+   "usd": 0.08,
+   "fal_usd": 0.1,
+   "page": "https://kie.ai/wan-2-7-video?model=wan%2F2-7-text-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-2 fast, 720p no video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-fast"
+   ],
+   "credits": 24.8,
+   "unit": "per second",
+   "usd": 0.124,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2-fast"
+  },
+  {
+   "desc": "bytedance/seedance-2 fast, 720p with video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-fast"
+   ],
+   "credits": 15.0,
+   "unit": "per second",
+   "usd": 0.075,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2-fast"
+  },
+  {
+   "desc": "bytedance/seedance-2 fast, 480p no video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-fast"
+   ],
+   "credits": 11.7,
+   "unit": "per second",
+   "usd": 0.059,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2-fast"
+  },
+  {
+   "desc": "bytedance/seedance-2 fast, 480p with video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2-fast"
+   ],
+   "credits": 6.8,
+   "unit": "per second",
+   "usd": 0.034,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2-fast"
+  },
+  {
+   "desc": "bytedance/seedance-2, 4K no video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2"
+   ],
+   "credits": 208.0,
+   "unit": "per second",
+   "usd": 1.04,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2"
+  },
+  {
+   "desc": "bytedance/seedance-2, 4K with video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2"
+   ],
+   "credits": 128.0,
+   "unit": "per second",
+   "usd": 0.64,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2"
+  },
+  {
+   "desc": "bytedance/seedance-2, 1080p with video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2"
+   ],
+   "credits": 62.0,
+   "unit": "per second",
+   "usd": 0.31,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2"
+  },
+  {
+   "desc": "bytedance/seedance-2, 1080p no video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2"
+   ],
+   "credits": 102.0,
+   "unit": "per second",
+   "usd": 0.51,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2"
+  },
+  {
+   "desc": "bytedance/seedance-2, 720p no video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2"
+   ],
+   "credits": 41.0,
+   "unit": "per second",
+   "usd": 0.205,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2"
+  },
+  {
+   "desc": "bytedance/seedance-2, 720p with video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2"
+   ],
+   "credits": 25.0,
+   "unit": "per second",
+   "usd": 0.125,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2"
+  },
+  {
+   "desc": "bytedance/seedance-2, 480p no video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2"
+   ],
+   "credits": 19.0,
+   "unit": "per second",
+   "usd": 0.095,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2"
+  },
+  {
+   "desc": "bytedance/seedance-2, 480p with video input",
+   "kind": "video",
+   "models": [
+    "bytedance/seedance-2"
+   ],
+   "credits": 11.5,
+   "unit": "per second",
+   "usd": 0.057,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedance-2-0?model=bytedance%2Fseedance-2"
+  },
+  {
+   "desc": "wan 2.7 image pro",
+   "kind": "image",
+   "models": [
+    "wan/2-7-image-pro"
+   ],
+   "credits": 12.0,
+   "unit": "per image",
+   "usd": 0.06,
+   "fal_usd": 0.075,
+   "page": "https://kie.ai/wan-2-7-image?model=wan%2F2-7-image-pro"
+  },
+  {
+   "desc": "wan 2.7 image",
+   "kind": "image",
+   "models": [
+    "wan/2-7-image",
+    "wan/2-7-image-pro"
+   ],
+   "credits": 4.8,
+   "unit": "per image",
+   "usd": 0.024,
+   "fal_usd": 0.03,
+   "page": "https://kie.ai/wan-2-7-image"
+  },
+  {
+   "desc": "grok-imagine/extend, 10s 720p",
+   "kind": "video",
+   "models": [
+    "grok-imagine/extend"
+   ],
+   "credits": 45.0,
+   "unit": "per video",
+   "usd": 0.225,
+   "fal_usd": 0.8,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Fextend"
+  },
+  {
+   "desc": "grok-imagine/extend, 10s 480p",
+   "kind": "video",
+   "models": [
+    "grok-imagine/extend"
+   ],
+   "credits": 24.0,
+   "unit": "per video",
+   "usd": 0.12,
+   "fal_usd": 0.6,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Fextend"
+  },
+  {
+   "desc": "grok-imagine/extend, 6s 720p",
+   "kind": "video",
+   "models": [
+    "grok-imagine/extend"
+   ],
+   "credits": 27.0,
+   "unit": "per video",
+   "usd": 0.135,
+   "fal_usd": 0.48,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Fextend"
+  },
+  {
+   "desc": "grok-imagine/extend, 6s 480p",
+   "kind": "video",
+   "models": [
+    "grok-imagine/extend"
+   ],
+   "credits": 14.4,
+   "unit": "per video",
+   "usd": 0.072,
+   "fal_usd": 0.36,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Fextend"
+  },
+  {
+   "desc": "seedream 4.5, image-to-image",
+   "kind": "image",
+   "models": [
+    "seedream/4.5-edit"
+   ],
+   "credits": 6.5,
+   "unit": "per image",
+   "usd": 0.0325,
+   "fal_usd": 0.04,
+   "page": "https://kie.ai/seedream-4-5?model=seedream%2F4.5-edit"
+  },
+  {
+   "desc": "seedream 4.5, text-to-image",
+   "kind": "image",
+   "models": [
+    "seedream/4.5-text-to-image"
+   ],
+   "credits": 6.5,
+   "unit": "per image",
+   "usd": 0.0325,
+   "fal_usd": 0.04,
+   "page": "https://kie.ai/seedream-4-5?model=seedream%2F4.5-text-to-image"
+  },
+  {
+   "desc": "Qwen Image 2, text-to-image",
+   "kind": "image",
+   "models": [
+    "qwen2/text-to-image"
+   ],
+   "credits": 5.6,
+   "unit": "per image",
+   "usd": 0.028,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/qwen-image-2?model=qwen2%2Ftext-to-image"
+  },
+  {
+   "desc": "Qwen Image 2, image-to-image",
+   "kind": "image",
+   "models": [
+    "qwen2/image-edit"
+   ],
+   "credits": 5.6,
+   "unit": "per image",
+   "usd": 0.028,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/qwen-image-2?model=qwen2%2Fimage-edit"
+  },
+  {
+   "desc": "kling 3.0 motion control, video-to-video, 1080P",
+   "kind": "video",
+   "models": [
+    "kling-3.0/motion-control"
+   ],
+   "credits": 30.2,
+   "unit": "per second",
+   "usd": 0.151,
+   "fal_usd": 0.168,
+   "page": "https://kie.ai/kling-3-motion-control"
+  },
+  {
+   "desc": "kling 3.0 motion control, video-to-video, 720P",
+   "kind": "video",
+   "models": [
+    "kling-3.0/motion-control"
+   ],
+   "credits": 22.7,
+   "unit": "per second",
+   "usd": 0.1135,
+   "fal_usd": 0.126,
+   "page": "https://kie.ai/kling-3-motion-control"
+  },
+  {
+   "desc": "Google nano banana 2, 4K",
+   "kind": "image",
+   "models": [
+    "nano-banana-2"
+   ],
+   "credits": 18.0,
+   "unit": "per image",
+   "usd": 0.09,
+   "fal_usd": 0.16,
+   "page": "https://kie.ai/nano-banana-2"
+  },
+  {
+   "desc": "Google nano banana 2, 2K",
+   "kind": "image",
+   "models": [
+    "nano-banana-2"
+   ],
+   "credits": 12.0,
+   "unit": "per image",
+   "usd": 0.06,
+   "fal_usd": 0.12,
+   "page": "https://kie.ai/nano-banana-2"
+  },
+  {
+   "desc": "Google nano banana 2, 1K",
+   "kind": "image",
+   "models": [
+    "nano-banana-2"
+   ],
+   "credits": 8.0,
+   "unit": "per image",
+   "usd": 0.04,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/nano-banana-2"
+  },
+  {
+   "desc": "seedream 5.0 Lite, image-to-image",
+   "kind": "image",
+   "models": [
+    "seedream/5-lite-image-to-image"
+   ],
+   "credits": 5.5,
+   "unit": "per image",
+   "usd": 0.0275,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/seedream5-0-lite?model=seedream%2F5-lite-image-to-image"
+  },
+  {
+   "desc": "seedream 5.0 Lite, text-to-image",
+   "kind": "image",
+   "models": [
+    "seedream/5-lite-text-to-image"
+   ],
+   "credits": 5.5,
+   "unit": "per image",
+   "usd": 0.0275,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/seedream5-0-lite?model=seedream%2F5-lite-text-to-image"
+  },
+  {
+   "desc": "Kling 3.0, video, without audio-4K",
+   "kind": "video",
+   "models": [
+    "kling-3.0/video"
+   ],
+   "credits": 75.5,
+   "unit": "per second",
+   "usd": 0.3775,
+   "fal_usd": 0.42,
+   "page": "https://kie.ai/kling-3-0"
+  },
+  {
+   "desc": "Kling 3.0, video, with audio-1080P",
+   "kind": "video",
+   "models": [
+    "kling-3.0/video"
+   ],
+   "credits": 30.2,
+   "unit": "per second",
+   "usd": 0.151,
+   "fal_usd": 0.168,
+   "page": "https://kie.ai/kling-3-0"
+  },
+  {
+   "desc": "Kling 3.0, video, without audio-1080P",
+   "kind": "video",
+   "models": [
+    "kling-3.0/video"
+   ],
+   "credits": 20.2,
+   "unit": "per second",
+   "usd": 0.101,
+   "fal_usd": 0.112,
+   "page": "https://kie.ai/kling-3-0"
+  },
+  {
+   "desc": "Kling 3.0, video, with audio-720P",
+   "kind": "video",
+   "models": [
+    "kling-3.0/video"
+   ],
+   "credits": 22.7,
+   "unit": "per second",
+   "usd": 0.1135,
+   "fal_usd": 0.126,
+   "page": "https://kie.ai/kling-3-0"
+  },
+  {
+   "desc": "Kling 3.0, video, without audio-720P",
+   "kind": "video",
+   "models": [
+    "kling-3.0/video"
+   ],
+   "credits": 15.1,
+   "unit": "per second",
+   "usd": 0.0755,
+   "fal_usd": 0.084,
+   "page": "https://kie.ai/kling-3-0"
+  },
+  {
+   "desc": "Recraft Remove Background, image to image",
+   "kind": "image",
+   "models": [
+    "recraft/remove-background"
+   ],
+   "credits": 1.0,
+   "unit": "per image",
+   "usd": 0.005,
+   "fal_usd": 0.01,
+   "page": "https://kie.ai/recraft-remove-background"
+  },
+  {
+   "desc": "kling 2.6, text-to-video, with audio-10.0s",
+   "kind": "video",
+   "models": [
+    "kling-2.6/text-to-video"
+   ],
+   "credits": 252.0,
+   "unit": "per video",
+   "usd": 1.26,
+   "fal_usd": 1.4,
+   "page": "https://kie.ai/kling-2-6?model=kling-2.6%2Ftext-to-video"
+  },
+  {
+   "desc": "kling 2.6, text-to-video, without audio-10.0s",
+   "kind": "video",
+   "models": [
+    "kling-2.6/text-to-video"
+   ],
+   "credits": 126.0,
+   "unit": "per video",
+   "usd": 0.63,
+   "fal_usd": 0.7,
+   "page": "https://kie.ai/kling-2-6?model=kling-2.6%2Ftext-to-video"
+  },
+  {
+   "desc": "kling 2.6, text-to-video, without audio-5.0s",
+   "kind": "video",
+   "models": [
+    "kling-2.6/text-to-video"
+   ],
+   "credits": 63.0,
+   "unit": "per video",
+   "usd": 0.315,
+   "fal_usd": 0.35,
+   "page": "https://kie.ai/kling-2-6?model=kling-2.6%2Ftext-to-video"
+  },
+  {
+   "desc": "kling 2.6, text-to-video, with audio-5.0s",
+   "kind": "video",
+   "models": [
+    "kling-2.6/text-to-video"
+   ],
+   "credits": 126.0,
+   "unit": "per video",
+   "usd": 0.63,
+   "fal_usd": 0.7,
+   "page": "https://kie.ai/kling-2-6?model=kling-2.6%2Ftext-to-video"
+  },
+  {
+   "desc": "kling 2.6, image-to-video, without audio-10.0s",
+   "kind": "video",
+   "models": [
+    "kling-2.6/image-to-video"
+   ],
+   "credits": 126.0,
+   "unit": "per video",
+   "usd": 0.63,
+   "fal_usd": 0.7,
+   "page": "https://kie.ai/kling-2-6?model=kling-2.6%2Fimage-to-video"
+  },
+  {
+   "desc": "kling 2.6, image-to-video, with audio-10.0s",
+   "kind": "video",
+   "models": [
+    "kling-2.6/image-to-video"
+   ],
+   "credits": 252.0,
+   "unit": "per video",
+   "usd": 1.26,
+   "fal_usd": 1.4,
+   "page": "https://kie.ai/kling-2-6?model=kling-2.6%2Fimage-to-video"
+  },
+  {
+   "desc": "kling 2.6, image-to-video, with audio-5.0s",
+   "kind": "video",
+   "models": [
+    "kling-2.6/image-to-video"
+   ],
+   "credits": 126.0,
+   "unit": "per video",
+   "usd": 0.63,
+   "fal_usd": 0.7,
+   "page": "https://kie.ai/kling-2-6?model=kling-2.6%2Fimage-to-video"
+  },
+  {
+   "desc": "kling 2.6, image-to-video, without audio-5.0s",
+   "kind": "video",
+   "models": [
+    "kling-2.6/image-to-video",
+    "kling-2.6/text-to-video"
+   ],
+   "credits": 63.0,
+   "unit": "per video",
+   "usd": 0.315,
+   "fal_usd": 0.35,
+   "page": "https://kie.ai/kling-2-6"
+  },
+  {
+   "desc": "wan 2.6, video-to-video, 5.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-video-to-video"
+   ],
+   "credits": 105.0,
+   "unit": "per video",
+   "usd": 0.525,
+   "fal_usd": 0.75,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-video-to-video"
+  },
+  {
+   "desc": "wan 2.6, video-to-video, 10.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-video-to-video"
+   ],
+   "credits": 210.0,
+   "unit": "per video",
+   "usd": 1.05,
+   "fal_usd": 1.5,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-video-to-video"
+  },
+  {
+   "desc": "wan 2.6, video-to-video, 10.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-video-to-video"
+   ],
+   "credits": 140.0,
+   "unit": "per video",
+   "usd": 0.7,
+   "fal_usd": 1.0,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-video-to-video"
+  },
+  {
+   "desc": "wan 2.6, image-to-video, 10.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-image-to-video"
+   ],
+   "credits": 210.0,
+   "unit": "per video",
+   "usd": 1.05,
+   "fal_usd": 1.5,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-image-to-video"
+  },
+  {
+   "desc": "wan 2.6, image-to-video, 15.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-image-to-video"
+   ],
+   "credits": 315.0,
+   "unit": "per video",
+   "usd": 1.575,
+   "fal_usd": 2.25,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-image-to-video"
+  },
+  {
+   "desc": "wan 2.6, video-to-video, 5.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-video-to-video"
+   ],
+   "credits": 70.0,
+   "unit": "per video",
+   "usd": 0.35,
+   "fal_usd": 0.5,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-video-to-video"
+  },
+  {
+   "desc": "wan 2.6, image-to-video, 5.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-image-to-video"
+   ],
+   "credits": 105.0,
+   "unit": "per video",
+   "usd": 0.525,
+   "fal_usd": 0.75,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-image-to-video"
+  },
+  {
+   "desc": "wan 2.6, image-to-video, 5.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-image-to-video"
+   ],
+   "credits": 70.0,
+   "unit": "per video",
+   "usd": 0.35,
+   "fal_usd": 0.5,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-image-to-video"
+  },
+  {
+   "desc": "wan 2.6, image-to-video, 10.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-image-to-video"
+   ],
+   "credits": 140.0,
+   "unit": "per video",
+   "usd": 0.7,
+   "fal_usd": 1.0,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-image-to-video"
+  },
+  {
+   "desc": "wan 2.6, image-to-video, 15.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-image-to-video"
+   ],
+   "credits": 210.0,
+   "unit": "per video",
+   "usd": 1.05,
+   "fal_usd": 1.5,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-image-to-video"
+  },
+  {
+   "desc": "wan 2.6, text to video, 5.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-text-to-video"
+   ],
+   "credits": 105.0,
+   "unit": "per video",
+   "usd": 0.525,
+   "fal_usd": 0.75,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-text-to-video"
+  },
+  {
+   "desc": "wan 2.6, text to video, 10.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-text-to-video"
+   ],
+   "credits": 210.0,
+   "unit": "per video",
+   "usd": 1.05,
+   "fal_usd": 1.5,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-text-to-video"
+  },
+  {
+   "desc": "wan 2.6, text to video, 15.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-text-to-video"
+   ],
+   "credits": 315.0,
+   "unit": "per video",
+   "usd": 1.575,
+   "fal_usd": 2.25,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-text-to-video"
+  },
+  {
+   "desc": "wan 2.6, text to video, 15.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-text-to-video"
+   ],
+   "credits": 210.0,
+   "unit": "per video",
+   "usd": 1.05,
+   "fal_usd": 1.5,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-text-to-video"
+  },
+  {
+   "desc": "wan 2.6, text to video, 10.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-text-to-video"
+   ],
+   "credits": 140.0,
+   "unit": "per video",
+   "usd": 0.7,
+   "fal_usd": 1.0,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-text-to-video"
+  },
+  {
+   "desc": "wan 2.6, text to video, 5.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-6-text-to-video"
+   ],
+   "credits": 70.0,
+   "unit": "per video",
+   "usd": 0.35,
+   "fal_usd": 0.5,
+   "page": "https://kie.ai/wan-2-6?model=wan%2F2-6-text-to-video"
+  },
+  {
+   "desc": "Qwen z-image, text-to-image, 1.0s",
+   "kind": "image",
+   "models": [
+    "z-image"
+   ],
+   "credits": 0.8,
+   "unit": "per image",
+   "usd": 0.004,
+   "fal_usd": 0.005,
+   "page": "https://kie.ai/z-image"
+  },
+  {
+   "desc": "Black Forest Labs Flux 2 Flex, text to image, 1.0s-1K",
+   "kind": "image",
+   "models": [
+    "flux-2/flex-text-to-image"
+   ],
+   "credits": 14.0,
+   "unit": "per image",
+   "usd": 0.07,
+   "fal_usd": 0.12,
+   "page": "https://kie.ai/flux-2?model=flux-2%2Fflex-text-to-image"
+  },
+  {
+   "desc": "Black Forest Labs Flux 2 Flex, text to image, 1.0s-2K",
+   "kind": "image",
+   "models": [
+    "flux-2/flex-text-to-image"
+   ],
+   "credits": 24.0,
+   "unit": "per image",
+   "usd": 0.12,
+   "fal_usd": 0.18,
+   "page": "https://kie.ai/flux-2?model=flux-2%2Fflex-text-to-image"
+  },
+  {
+   "desc": "Black Forest Labs Flux 2 Flex, image to image, 1.0s-2K",
+   "kind": "image",
+   "models": [
+    "flux-2/flex-image-to-image"
+   ],
+   "credits": 24.0,
+   "unit": "per image",
+   "usd": 0.12,
+   "fal_usd": 0.18,
+   "page": "https://kie.ai/flux-2?model=flux-2%2Fflex-image-to-image"
+  },
+  {
+   "desc": "Black Forest Labs flux-2 pro, text-to-image, 1.0s-2K",
+   "kind": "image",
+   "models": [
+    "flux-2/pro-text-to-image"
+   ],
+   "credits": 7.0,
+   "unit": "per image",
+   "usd": 0.035,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/flux-2?model=flux-2%2Fpro-text-to-image"
+  },
+  {
+   "desc": "Black Forest Labs Flux 2 Flex, image to image, 1.0s-1K",
+   "kind": "image",
+   "models": [
+    "flux-2/flex-image-to-image"
+   ],
+   "credits": 14.0,
+   "unit": "per image",
+   "usd": 0.07,
+   "fal_usd": 0.12,
+   "page": "https://kie.ai/flux-2?model=flux-2%2Fflex-image-to-image"
+  },
+  {
+   "desc": "Black Forest Labs flux-2 pro, image to image, 1.0s-2K",
+   "kind": "image",
+   "models": [
+    "flux-2/pro-image-to-image"
+   ],
+   "credits": 7.0,
+   "unit": "per image",
+   "usd": 0.035,
+   "fal_usd": 0.045,
+   "page": "https://kie.ai/flux-2?model=flux-2%2Fpro-image-to-image"
+  },
+  {
+   "desc": "Black Forest Labs flux-2 pro, text-to-image, 1.0s-1K",
+   "kind": "image",
+   "models": [
+    "flux-2/pro-text-to-image"
+   ],
+   "credits": 5.0,
+   "unit": "per image",
+   "usd": 0.025,
+   "fal_usd": 0.03,
+   "page": "https://kie.ai/flux-2?model=flux-2%2Fpro-text-to-image"
+  },
+  {
+   "desc": "Black Forest Labs flux-2 pro, image to image, 1.0s-1K",
+   "kind": "image",
+   "models": [
+    "flux-2/pro-image-to-image"
+   ],
+   "credits": 5.0,
+   "unit": "per image",
+   "usd": 0.025,
+   "fal_usd": 0.03,
+   "page": "https://kie.ai/flux-2?model=flux-2%2Fpro-image-to-image"
+  },
+  {
+   "desc": "Google nano banana pro, 1/2K",
+   "kind": "image",
+   "models": [
+    "nano-banana-pro"
+   ],
+   "credits": 18.0,
+   "unit": "per image",
+   "usd": 0.09,
+   "fal_usd": 0.15,
+   "page": "https://kie.ai/nano-banana-pro"
+  },
+  {
+   "desc": "Google nano banana pro, 4K",
+   "kind": "image",
+   "models": [
+    "nano-banana-pro"
+   ],
+   "credits": 24.0,
+   "unit": "per image",
+   "usd": 0.12,
+   "fal_usd": 0.3,
+   "page": "https://kie.ai/nano-banana-pro"
+  },
+  {
+   "desc": "grok-imagine, upscale, 720P \u2192 1080P",
+   "kind": "video",
+   "models": [
+    "grok-imagine/upscale"
+   ],
+   "credits": 20.0,
+   "unit": "per upscale",
+   "usd": 0.1,
+   "fal_usd": null,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Fupscale"
+  },
+  {
+   "desc": "grok-imagine, upscale, 480P \u2192 1080P",
+   "kind": "video",
+   "models": [
+    "grok-imagine/upscale"
+   ],
+   "credits": 30.0,
+   "unit": "per upscale",
+   "usd": 0.15,
+   "fal_usd": null,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Fupscale"
+  },
+  {
+   "desc": "grok-imagine, text-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "grok-imagine/text-to-video"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": null,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Ftext-to-video"
+  },
+  {
+   "desc": "grok-imagine, image-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "grok-imagine/image-to-video"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": null,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Fimage-to-video"
+  },
+  {
+   "desc": "grok-imagine, text-to-image(quality)",
+   "kind": "image",
+   "models": [
+    "grok-imagine/text-to-image"
+   ],
+   "credits": 5.0,
+   "unit": "per generation",
+   "usd": 0.025,
+   "fal_usd": 0.05,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Ftext-to-image"
+  },
+  {
+   "desc": "grok-imagine, image-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "grok-imagine/image-to-video"
+   ],
+   "credits": 4.5,
+   "unit": "per second",
+   "usd": 0.0225,
+   "fal_usd": 0.07,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Fimage-to-video"
+  },
+  {
+   "desc": "grok-imagine, text-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "grok-imagine/text-to-video"
+   ],
+   "credits": 4.5,
+   "unit": "per second",
+   "usd": 0.0225,
+   "fal_usd": 0.07,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Ftext-to-video"
+  },
+  {
+   "desc": "grok-imagine, image-to-video, 480p",
+   "kind": "video",
+   "models": [
+    "grok-imagine/image-to-video"
+   ],
+   "credits": 2.4,
+   "unit": "per second",
+   "usd": 0.012,
+   "fal_usd": 0.05,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Fimage-to-video"
+  },
+  {
+   "desc": "grok-imagine, text-to-video, 480p",
+   "kind": "video",
+   "models": [
+    "grok-imagine/text-to-video"
+   ],
+   "credits": 2.4,
+   "unit": "per second",
+   "usd": 0.012,
+   "fal_usd": 0.05,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Ftext-to-video"
+  },
+  {
+   "desc": "grok-imagine, image-to-image",
+   "kind": "image",
+   "models": [
+    "grok-imagine/image-to-image"
+   ],
+   "credits": 4.0,
+   "unit": "per generation",
+   "usd": 0.02,
+   "fal_usd": 0.022,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Fimage-to-image"
+  },
+  {
+   "desc": "grok-imagine, text-to-image",
+   "kind": "image",
+   "models": [
+    "grok-imagine/text-to-image"
+   ],
+   "credits": 4.0,
+   "unit": "per 2 images",
+   "usd": 0.02,
+   "fal_usd": 0.02,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Ftext-to-image"
+  },
+  {
+   "desc": "grok-imagine, upscale, 480p\u2192720p",
+   "kind": "video",
+   "models": [
+    "grok-imagine/upscale"
+   ],
+   "credits": 10.0,
+   "unit": "per upscale",
+   "usd": 0.05,
+   "fal_usd": null,
+   "page": "https://kie.ai/grok-imagine?model=grok-imagine%2Fupscale"
+  },
+  {
+   "desc": "hailuo 2.3, image-to-video, Pro-10.0s-768p",
+   "kind": "video",
+   "models": [
+    "hailuo/2-3-image-to-video-pro"
+   ],
+   "credits": 90.0,
+   "unit": "per video",
+   "usd": 0.45,
+   "fal_usd": 0.56,
+   "page": "https://kie.ai/hailuo-2-3?model=hailuo%2F2-3-image-to-video-pro"
+  },
+  {
+   "desc": "hailuo 2.3, image-to-video, Pro-6.0s-1080p",
+   "kind": "video",
+   "models": [
+    "hailuo/2-3-image-to-video-pro"
+   ],
+   "credits": 80.0,
+   "unit": "per video",
+   "usd": 0.4,
+   "fal_usd": 0.49,
+   "page": "https://kie.ai/hailuo-2-3?model=hailuo%2F2-3-image-to-video-pro"
+  },
+  {
+   "desc": "hailuo 2.3, image-to-video, Pro-6.0s-768p",
+   "kind": "video",
+   "models": [
+    "hailuo/2-3-image-to-video-pro"
+   ],
+   "credits": 45.0,
+   "unit": "per video",
+   "usd": 0.225,
+   "fal_usd": 0.28,
+   "page": "https://kie.ai/hailuo-2-3?model=hailuo%2F2-3-image-to-video-pro"
+  },
+  {
+   "desc": "hailuo 2.3, image-to-video, Standard-6.0s-768p",
+   "kind": "video",
+   "models": [
+    "hailuo/2-3-image-to-video-standard"
+   ],
+   "credits": 30.0,
+   "unit": "per video",
+   "usd": 0.15,
+   "fal_usd": 0.28,
+   "page": "https://kie.ai/hailuo-2-3?model=hailuo%2F2-3-image-to-video-standard"
+  },
+  {
+   "desc": "hailuo 2.3, image-to-video, Standard-10.0s-768p",
+   "kind": "video",
+   "models": [
+    "hailuo/2-3-image-to-video-standard"
+   ],
+   "credits": 50.0,
+   "unit": "per video",
+   "usd": 0.25,
+   "fal_usd": 0.56,
+   "page": "https://kie.ai/hailuo-2-3?model=hailuo%2F2-3-image-to-video-standard"
+  },
+  {
+   "desc": "hailuo 2.3, image-to-video, Standard-6.0s-1080p",
+   "kind": "video",
+   "models": [
+    "hailuo/2-3-image-to-video-standard"
+   ],
+   "credits": 50.0,
+   "unit": "per video",
+   "usd": 0.25,
+   "fal_usd": 0.49,
+   "page": "https://kie.ai/hailuo-2-3?model=hailuo%2F2-3-image-to-video-standard"
+  },
+  {
+   "desc": "Google veo 3.1, reference-to-video, Lite-4k",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 150.0,
+   "unit": "per video",
+   "usd": 0.75,
+   "fal_usd": 4.8,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, reference-to-video, Lite-1080p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 35.0,
+   "unit": "per video",
+   "usd": 0.175,
+   "fal_usd": 3.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, reference-to-video, Lite-720p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 30.0,
+   "unit": "per video",
+   "usd": 0.15,
+   "fal_usd": 3.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, reference-to-video, Fast-4k",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 180.0,
+   "unit": "per video",
+   "usd": 0.9,
+   "fal_usd": 1.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, reference-to-video, Fast-1080p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 65.0,
+   "unit": "per video",
+   "usd": 0.325,
+   "fal_usd": 1.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, Extend, Lite",
+   "kind": "video",
+   "models": [
+    "veo/extend"
+   ],
+   "credits": 30.0,
+   "unit": "per video",
+   "usd": 0.15,
+   "fal_usd": null,
+   "page": "https://kie.ai/veo-3-1?model=veo%2Fextend"
+  },
+  {
+   "desc": "Google veo 3.1, text-to-video, Quality-4K",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 370.0,
+   "unit": "per video",
+   "usd": 1.85,
+   "fal_usd": 4.8,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, image-to-video, Quality-4K",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 370.0,
+   "unit": "per video",
+   "usd": 1.85,
+   "fal_usd": 4.8,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, text-to-video, Quality-1080p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 255.0,
+   "unit": "per video",
+   "usd": 1.275,
+   "fal_usd": 3.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, image-to-video, Quality-1080p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 255.0,
+   "unit": "per video",
+   "usd": 1.275,
+   "fal_usd": 3.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, text-to-video, Quality-720p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 250.0,
+   "unit": "per video",
+   "usd": 1.25,
+   "fal_usd": 3.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, image-to-video, Quality-720p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 250.0,
+   "unit": "per video",
+   "usd": 1.25,
+   "fal_usd": 3.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, text-to-video, Fast-4K",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 180.0,
+   "unit": "per video",
+   "usd": 0.9,
+   "fal_usd": 2.4,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, image-to-video, Fast-4K",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 180.0,
+   "unit": "per video",
+   "usd": 0.9,
+   "fal_usd": 2.4,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, text-to-video, Fast-1080p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 65.0,
+   "unit": "per video",
+   "usd": 0.325,
+   "fal_usd": 1.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, image-to-video, Fast-1080p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 65.0,
+   "unit": "per video",
+   "usd": 0.325,
+   "fal_usd": 1.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, text-to-video, Fast-720p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 60.0,
+   "unit": "per video",
+   "usd": 0.3,
+   "fal_usd": 1.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, image-to-video, Fast-720p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 60.0,
+   "unit": "per video",
+   "usd": 0.3,
+   "fal_usd": 1.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, text-to-video, Lite-4K",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 150.0,
+   "unit": "per video",
+   "usd": 0.75,
+   "fal_usd": null,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, image-to-video, Lite-4K",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 150.0,
+   "unit": "per video",
+   "usd": 0.75,
+   "fal_usd": null,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, text-to-video, Lite-1080p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 35.0,
+   "unit": "per video",
+   "usd": 0.175,
+   "fal_usd": 0.64,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, image-to-video, Lite-1080p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 35.0,
+   "unit": "per video",
+   "usd": 0.175,
+   "fal_usd": 0.64,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, text-to-video, Lite-720p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 30.0,
+   "unit": "per video",
+   "usd": 0.15,
+   "fal_usd": 0.4,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, image-to-video, Lite-720p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 30.0,
+   "unit": "per video",
+   "usd": 0.15,
+   "fal_usd": 0.45,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "Google veo 3.1, Extend, Quality",
+   "kind": "video",
+   "models": [
+    "veo/extend"
+   ],
+   "credits": 250.0,
+   "unit": "per video",
+   "usd": 1.25,
+   "fal_usd": 2.8,
+   "page": "https://kie.ai/veo-3-1?model=veo%2Fextend"
+  },
+  {
+   "desc": "Google veo 3.1, Extend, Fast",
+   "kind": "video",
+   "models": [
+    "veo/extend"
+   ],
+   "credits": 60.0,
+   "unit": "per video",
+   "usd": 0.3,
+   "fal_usd": 1.05,
+   "page": "https://kie.ai/veo-3-1?model=veo%2Fextend"
+  },
+  {
+   "desc": "Google veo 3.1, Get 1080P Video",
+   "kind": "video",
+   "models": [
+    "veo/get-1080p-video"
+   ],
+   "credits": 5.0,
+   "unit": "per video",
+   "usd": 0.025,
+   "fal_usd": null,
+   "page": "https://kie.ai/veo-3-1?model=veo%2Fget-1080p-video"
+  },
+  {
+   "desc": "Google veo 3.1, Get 4K Video",
+   "kind": "video",
+   "models": [
+    "veo/get-4k-video"
+   ],
+   "credits": 120.0,
+   "unit": "per video",
+   "usd": 0.6,
+   "fal_usd": null,
+   "page": "https://kie.ai/veo-3-1?model=veo%2Fget-4k-video"
+  },
+  {
+   "desc": "Google veo 3.1, reference-to-video, Fast-720p",
+   "kind": "video",
+   "models": [
+    "veo-3-1"
+   ],
+   "credits": 60.0,
+   "unit": "per video",
+   "usd": 0.3,
+   "fal_usd": 1.2,
+   "page": "https://kie.ai/veo-3-1"
+  },
+  {
+   "desc": "OpenAI 4o image, text-to-image",
+   "kind": "image",
+   "models": [
+    "4o-image-api"
+   ],
+   "credits": 6.0,
+   "unit": "per image",
+   "usd": 0.03,
+   "fal_usd": 0.167,
+   "page": "https://kie.ai/4o-image-api"
+  },
+  {
+   "desc": "Black Forest Labs flux1-kontext, text-to-image, Pro",
+   "kind": "image",
+   "models": [
+    "flux1-kontext"
+   ],
+   "credits": 5.0,
+   "unit": "per image",
+   "usd": 0.025,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/flux-kontext-api"
+  },
+  {
+   "desc": "Black Forest Labs flux1-kontext, text-to-image, Max",
+   "kind": "image",
+   "models": [
+    "flux1-kontext"
+   ],
+   "credits": 10.0,
+   "unit": "per image",
+   "usd": 0.05,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/flux-kontext-api"
+  },
+  {
+   "desc": "kling 2.5 turbo, text-to-video, Turbo Pro-10.0s",
+   "kind": "video",
+   "models": [
+    "kling/v2-5-turbo-text-to-video-pro"
+   ],
+   "credits": 126.0,
+   "unit": "per video",
+   "usd": 0.63,
+   "fal_usd": 0.7,
+   "page": "https://kie.ai/kling-2-5?model=kling%2Fv2-5-turbo-text-to-video-pro"
+  },
+  {
+   "desc": "kling 2.5 turbo, image-to-video, Turbo Pro-5.0s",
+   "kind": "video",
+   "models": [
+    "kling/v2-5-turbo-image-to-video-pro"
+   ],
+   "credits": 63.0,
+   "unit": "per video",
+   "usd": 0.315,
+   "fal_usd": 0.35,
+   "page": "https://kie.ai/kling-2-5?model=kling%2Fv2-5-turbo-image-to-video-pro"
+  },
+  {
+   "desc": "kling 2.5 turbo, image-to-video, Turbo Pro-10.0s",
+   "kind": "video",
+   "models": [
+    "kling/v2-5-turbo-image-to-video-pro"
+   ],
+   "credits": 126.0,
+   "unit": "per video",
+   "usd": 0.63,
+   "fal_usd": 0.7,
+   "page": "https://kie.ai/kling-2-5?model=kling%2Fv2-5-turbo-image-to-video-pro"
+  },
+  {
+   "desc": "kling 2.5 turbo, text-to-video, Turbo Pro-5.0s",
+   "kind": "video",
+   "models": [
+    "kling/v2-5-turbo-text-to-video-pro"
+   ],
+   "credits": 63.0,
+   "unit": "per video",
+   "usd": 0.315,
+   "fal_usd": 0.35,
+   "page": "https://kie.ai/kling-2-5?model=kling%2Fv2-5-turbo-text-to-video-pro"
+  },
+  {
+   "desc": "wan 2.5, text-to-video, default-10.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-5-text-to-video"
+   ],
+   "credits": 120.0,
+   "unit": "per video",
+   "usd": 0.6,
+   "fal_usd": 1.0,
+   "page": "https://kie.ai/wan-2-5?model=wan%2F2-5-text-to-video"
+  },
+  {
+   "desc": "wan 2.5, text-to-video, default-5.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-5-text-to-video"
+   ],
+   "credits": 100.0,
+   "unit": "per video",
+   "usd": 0.5,
+   "fal_usd": 0.75,
+   "page": "https://kie.ai/wan-2-5?model=wan%2F2-5-text-to-video"
+  },
+  {
+   "desc": "wan 2.5, text-to-video, default-10.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-5-text-to-video"
+   ],
+   "credits": 200.0,
+   "unit": "per video",
+   "usd": 1.0,
+   "fal_usd": 1.5,
+   "page": "https://kie.ai/wan-2-5?model=wan%2F2-5-text-to-video"
+  },
+  {
+   "desc": "wan 2.5, image-to-video, default-10.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-5-image-to-video"
+   ],
+   "credits": 200.0,
+   "unit": "per video",
+   "usd": 1.0,
+   "fal_usd": 1.5,
+   "page": "https://kie.ai/wan-2-5?model=wan%2F2-5-image-to-video"
+  },
+  {
+   "desc": "wan 2.5, text-to-video, default-5.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-5-text-to-video"
+   ],
+   "credits": 60.0,
+   "unit": "per video",
+   "usd": 0.3,
+   "fal_usd": 0.5,
+   "page": "https://kie.ai/wan-2-5?model=wan%2F2-5-text-to-video"
+  },
+  {
+   "desc": "wan 2.5, image-to-video, default-10.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-5-image-to-video"
+   ],
+   "credits": 120.0,
+   "unit": "per video",
+   "usd": 0.6,
+   "fal_usd": 1.0,
+   "page": "https://kie.ai/wan-2-5?model=wan%2F2-5-image-to-video"
+  },
+  {
+   "desc": "wan 2.5, image-to-video, default-5.0s-1080p",
+   "kind": "video",
+   "models": [
+    "wan/2-5-image-to-video"
+   ],
+   "credits": 100.0,
+   "unit": "per video",
+   "usd": 0.5,
+   "fal_usd": 0.75,
+   "page": "https://kie.ai/wan-2-5?model=wan%2F2-5-image-to-video"
+  },
+  {
+   "desc": "wan 2.5, image-to-video, default-5.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-5-image-to-video"
+   ],
+   "credits": 60.0,
+   "unit": "per video",
+   "usd": 0.3,
+   "fal_usd": 0.5,
+   "page": "https://kie.ai/wan-2-5?model=wan%2F2-5-image-to-video"
+  },
+  {
+   "desc": "wan 2.2 Animate, 2.2 Animate Replace, 1.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-2-animate-move",
+    "wan/2-2-animate-replace"
+   ],
+   "credits": 12.5,
+   "unit": "per second",
+   "usd": 0.0625,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/wan-animate"
+  },
+  {
+   "desc": "wan 2.2 Animate, 2.2 Animate Replace, 1.0s-580p",
+   "kind": "video",
+   "models": [
+    "wan/2-2-animate-move",
+    "wan/2-2-animate-replace"
+   ],
+   "credits": 9.5,
+   "unit": "per second",
+   "usd": 0.0475,
+   "fal_usd": 0.06,
+   "page": "https://kie.ai/wan-animate"
+  },
+  {
+   "desc": "wan 2.2 Animate, 2.2 Animate Replace, 1.0s-480p",
+   "kind": "video",
+   "models": [
+    "wan/2-2-animate-move",
+    "wan/2-2-animate-replace"
+   ],
+   "credits": 6.0,
+   "unit": "per second",
+   "usd": 0.03,
+   "fal_usd": 0.04,
+   "page": "https://kie.ai/wan-animate"
+  },
+  {
+   "desc": "wan 2.2 Animate, 2.2 Animate Move, 1.0s-720p",
+   "kind": "video",
+   "models": [
+    "wan/2-2-animate-move",
+    "wan/2-2-animate-replace"
+   ],
+   "credits": 12.5,
+   "unit": "per second",
+   "usd": 0.0625,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/wan-animate"
+  },
+  {
+   "desc": "hailuo 02, image-to-video, Standard-6.0s-768p",
+   "kind": "video",
+   "models": [
+    "hailuo/02-image-to-video-standard"
+   ],
+   "credits": 30.0,
+   "unit": "per video",
+   "usd": 0.15,
+   "fal_usd": 0.27,
+   "page": "https://kie.ai/hailuo-api?model=hailuo%2F02-image-to-video-standard"
+  },
+  {
+   "desc": "hailuo 02, text-to-video, Standard-10.0s-768p",
+   "kind": "video",
+   "models": [
+    "hailuo/02-text-to-video-standard"
+   ],
+   "credits": 50.0,
+   "unit": "per video",
+   "usd": 0.25,
+   "fal_usd": 0.45,
+   "page": "https://kie.ai/hailuo-api?model=hailuo%2F02-text-to-video-standard"
+  },
+  {
+   "desc": "hailuo 02, image-to-video, Standard-10.0s-512p",
+   "kind": "video",
+   "models": [
+    "hailuo/02-image-to-video-standard"
+   ],
+   "credits": 20.0,
+   "unit": "per video",
+   "usd": 0.1,
+   "fal_usd": 0.17,
+   "page": "https://kie.ai/hailuo-api?model=hailuo%2F02-image-to-video-standard"
+  },
+  {
+   "desc": "hailuo 02, image-to-video, Standard-10.0s-768p",
+   "kind": "video",
+   "models": [
+    "hailuo/02-image-to-video-standard"
+   ],
+   "credits": 50.0,
+   "unit": "per video",
+   "usd": 0.25,
+   "fal_usd": 0.45,
+   "page": "https://kie.ai/hailuo-api?model=hailuo%2F02-image-to-video-standard"
+  },
+  {
+   "desc": "hailuo 02, text-to-video, Standard-6.0s-768p",
+   "kind": "video",
+   "models": [
+    "hailuo/02-text-to-video-standard"
+   ],
+   "credits": 30.0,
+   "unit": "per video",
+   "usd": 0.15,
+   "fal_usd": 0.27,
+   "page": "https://kie.ai/hailuo-api?model=hailuo%2F02-text-to-video-standard"
+  },
+  {
+   "desc": "hailuo 02, image-to-video, Standard-6.0s-512p",
+   "kind": "video",
+   "models": [
+    "hailuo/02-image-to-video-standard"
+   ],
+   "credits": 12.0,
+   "unit": "per video",
+   "usd": 0.06,
+   "fal_usd": 0.102,
+   "page": "https://kie.ai/hailuo-api?model=hailuo%2F02-image-to-video-standard"
+  },
+  {
+   "desc": "hailuo 02, image-to-video, Pro-6.0s-1080p",
+   "kind": "video",
+   "models": [
+    "hailuo/02-image-to-video-pro"
+   ],
+   "credits": 57.0,
+   "unit": "per video",
+   "usd": 0.285,
+   "fal_usd": 0.48,
+   "page": "https://kie.ai/hailuo-api?model=hailuo%2F02-image-to-video-pro"
+  },
+  {
+   "desc": "hailuo 02, text-to-video, Pro-6.0s-1080p",
+   "kind": "video",
+   "models": [
+    "hailuo/02-text-to-video-pro"
+   ],
+   "credits": 57.0,
+   "unit": "per video",
+   "usd": 0.285,
+   "fal_usd": 0.48,
+   "page": "https://kie.ai/hailuo-api?model=hailuo%2F02-text-to-video-pro"
+  },
+  {
+   "desc": "Topaz Video Upscaler, upscale factor 4x",
+   "kind": "video",
+   "models": [
+    "topaz/video-upscale"
+   ],
+   "credits": 14.0,
+   "unit": "per second",
+   "usd": 0.07,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/topaz-video-upscaler"
+  },
+  {
+   "desc": "Topaz Video Upscaler, upscale factor 1x/2x",
+   "kind": "video",
+   "models": [
+    "topaz/video-upscale"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/topaz-video-upscaler"
+  },
+  {
+   "desc": "Kling AI Avatar, lip sync, Standard-720p (audio up to 5 minutes)",
+   "kind": "video",
+   "models": [
+    "kling/ai-avatar-standard"
+   ],
+   "credits": 10.1,
+   "unit": "per second",
+   "usd": 0.0505,
+   "fal_usd": 0.056,
+   "page": "https://kie.ai/kling-ai-avatar?model=kling%2Fai-avatar-standard"
+  },
+  {
+   "desc": "Kling AI Avatar, lip sync, Pro-1080p (audio up to 5 minutes)",
+   "kind": "video",
+   "models": [
+    "kling/ai-avatar-pro"
+   ],
+   "credits": 20.2,
+   "unit": "per second",
+   "usd": 0.101,
+   "fal_usd": 0.112,
+   "page": "https://kie.ai/kling-ai-avatar?model=kling%2Fai-avatar-pro"
+  },
+  {
+   "desc": "MeiGen-AI InfiniteTalk, lip sync, up to 15 seconds-480p",
+   "kind": "video",
+   "models": [
+    "infinitalk/from-audio"
+   ],
+   "credits": 3.0,
+   "unit": "per second",
+   "usd": 0.015,
+   "fal_usd": 0.2,
+   "page": "https://kie.ai/infinitalk"
+  },
+  {
+   "desc": "MeiGen-AI InfiniteTalk, lip sync, up to 15 seconds-720p",
+   "kind": "video",
+   "models": [
+    "infinitalk/from-audio"
+   ],
+   "credits": 12.0,
+   "unit": "per second",
+   "usd": 0.06,
+   "fal_usd": 0.4,
+   "page": "https://kie.ai/infinitalk"
+  },
+  {
+   "desc": "Recraft Crisp Upscale, image to image",
+   "kind": "image",
+   "models": [
+    "recraft/crisp-upscale"
+   ],
+   "credits": 0.5,
+   "unit": "per image",
+   "usd": 0.0025,
+   "fal_usd": 0.004,
+   "page": "https://kie.ai/recraft-crisp-upscale"
+  },
+  {
+   "desc": "ideogram v3-remix, image-to-image, BALANCED",
+   "kind": "image",
+   "models": [
+    "ideogram/v3-remix"
+   ],
+   "credits": 7.0,
+   "unit": "per image",
+   "usd": 0.035,
+   "fal_usd": 0.06,
+   "page": "https://kie.ai/ideogram/v3?model=ideogram%2Fv3-remix"
+  },
+  {
+   "desc": "ideogram v3-remix, image-to-image, QUALITY",
+   "kind": "image",
+   "models": [
+    "ideogram/v3-remix"
+   ],
+   "credits": 10.0,
+   "unit": "per image",
+   "usd": 0.05,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/ideogram/v3?model=ideogram%2Fv3-remix"
+  },
+  {
+   "desc": "ideogram v3-edit, image-to-image, QUALITY",
+   "kind": "image",
+   "models": [
+    "ideogram/v3-edit"
+   ],
+   "credits": 10.0,
+   "unit": "per image",
+   "usd": 0.05,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/ideogram/v3?model=ideogram%2Fv3-edit"
+  },
+  {
+   "desc": "ideogram v3-remix, image-to-image, TURBO",
+   "kind": "image",
+   "models": [
+    "ideogram/v3-remix"
+   ],
+   "credits": 3.5,
+   "unit": "per image",
+   "usd": 0.0175,
+   "fal_usd": 0.03,
+   "page": "https://kie.ai/ideogram/v3?model=ideogram%2Fv3-remix"
+  },
+  {
+   "desc": "ideogram v3-edit, image-to-image, BALANCED",
+   "kind": "image",
+   "models": [
+    "ideogram/v3-edit"
+   ],
+   "credits": 7.0,
+   "unit": "per image",
+   "usd": 0.035,
+   "fal_usd": 0.06,
+   "page": "https://kie.ai/ideogram/v3?model=ideogram%2Fv3-edit"
+  },
+  {
+   "desc": "ideogram v3-edit, image-to-image, TURBO",
+   "kind": "image",
+   "models": [
+    "ideogram/v3-edit"
+   ],
+   "credits": 3.5,
+   "unit": "per image",
+   "usd": 0.0175,
+   "fal_usd": 0.03,
+   "page": "https://kie.ai/ideogram/v3?model=ideogram%2Fv3-edit"
+  },
+  {
+   "desc": "Wan 2.2 A14B Turbo API Speech to Video, 480p",
+   "kind": "video",
+   "models": [
+    "wan/2-2-a14b-speech-to-video-turbo"
+   ],
+   "credits": 12.0,
+   "unit": "per second",
+   "usd": 0.06,
+   "fal_usd": 0.1,
+   "page": "https://kie.ai/wan-speech-to-video-turbo"
+  },
+  {
+   "desc": "Wan 2.2 A14B Turbo API Speech to Video, 720p",
+   "kind": "video",
+   "models": [
+    "wan/2-2-a14b-speech-to-video-turbo"
+   ],
+   "credits": 24.0,
+   "unit": "per second",
+   "usd": 0.12,
+   "fal_usd": 0.2,
+   "page": "https://kie.ai/wan-speech-to-video-turbo"
+  },
+  {
+   "desc": "Wan 2.2 A14B Turbo API Speech to Video, 580p",
+   "kind": "video",
+   "models": [
+    "wan/2-2-a14b-speech-to-video-turbo"
+   ],
+   "credits": 18.0,
+   "unit": "per second",
+   "usd": 0.09,
+   "fal_usd": 0.15,
+   "page": "https://kie.ai/wan-speech-to-video-turbo"
+  },
+  {
+   "desc": "Qwen Image, text-to-image",
+   "kind": "image",
+   "models": [
+    "qwen/text-to-image",
+    "qwen/image-to-image"
+   ],
+   "credits": 4.0,
+   "unit": "per megapixel",
+   "usd": 0.02,
+   "fal_usd": 0.03,
+   "page": "https://kie.ai/qwen-image"
+  },
+  {
+   "desc": "Qwen Image, image-to-image",
+   "kind": "image",
+   "models": [
+    "qwen/text-to-image",
+    "qwen/image-to-image"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": null,
+   "page": "https://kie.ai/qwen-image"
+  },
+  {
+   "desc": "google imagen4, text-to-image, Fast",
+   "kind": "image",
+   "models": [
+    "google/imagen4-fast"
+   ],
+   "credits": 4.0,
+   "unit": "per request",
+   "usd": 0.02,
+   "fal_usd": null,
+   "page": "https://kie.ai/google/imagen4?model=google%2Fimagen4-fast"
+  },
+  {
+   "desc": "google imagen4, text-to-image, Ultra",
+   "kind": "image",
+   "models": [
+    "google/imagen4-ultra"
+   ],
+   "credits": 12.0,
+   "unit": "per image",
+   "usd": 0.06,
+   "fal_usd": null,
+   "page": "https://kie.ai/google/imagen4?model=google%2Fimagen4-ultra"
+  },
+  {
+   "desc": "Google nano banana edit, image-to-image",
+   "kind": "image",
+   "models": [
+    "google/nano-banana-edit"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": 0.039,
+   "page": "https://kie.ai/nano-banana?model=google%2Fnano-banana-edit"
+  },
+  {
+   "desc": "Google nano banana, text-to-image",
+   "kind": "image",
+   "models": [
+    "google/nano-banana",
+    "google/nano-banana-edit"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": 0.039,
+   "page": "https://kie.ai/nano-banana"
+  },
+  {
+   "desc": "Qwen image-edit, image-to-image",
+   "kind": "image",
+   "models": [
+    "qwen/image-edit"
+   ],
+   "credits": 5.0,
+   "unit": "per megapixel",
+   "usd": 0.025,
+   "fal_usd": 0.035,
+   "page": "https://kie.ai/qwen/image-edit"
+  },
+  {
+   "desc": "ideogram character, image-to-image, BALANCED",
+   "kind": "image",
+   "models": [
+    "ideogram/character"
+   ],
+   "credits": 18.0,
+   "unit": "per image",
+   "usd": 0.09,
+   "fal_usd": 0.15,
+   "page": "https://kie.ai/ideogram/character"
+  },
+  {
+   "desc": "ideogram character, image-to-image, QUALITY",
+   "kind": "image",
+   "models": [
+    "ideogram/character"
+   ],
+   "credits": 24.0,
+   "unit": "per image",
+   "usd": 0.12,
+   "fal_usd": 0.2,
+   "page": "https://kie.ai/ideogram/character?model=ideogram%2Fcharacter"
+  },
+  {
+   "desc": "ideogram character-remix, image-to-image, BALANCED",
+   "kind": "image",
+   "models": [
+    "ideogram/character-remix"
+   ],
+   "credits": 18.0,
+   "unit": "per image",
+   "usd": 0.09,
+   "fal_usd": 0.15,
+   "page": "https://kie.ai/ideogram/character?model=ideogram%2Fcharacter-remix"
+  },
+  {
+   "desc": "ideogram character-remix, image-to-image, QUALITY",
+   "kind": "image",
+   "models": [
+    "ideogram/character-remix"
+   ],
+   "credits": 24.0,
+   "unit": "per image",
+   "usd": 0.12,
+   "fal_usd": 0.2,
+   "page": "https://kie.ai/ideogram/character?model=ideogram%2Fcharacter-remix"
+  },
+  {
+   "desc": "ideogram character, image-to-image, TURBO",
+   "kind": "image",
+   "models": [
+    "ideogram/character"
+   ],
+   "credits": 12.0,
+   "unit": "per image",
+   "usd": 0.06,
+   "fal_usd": 0.1,
+   "page": "https://kie.ai/ideogram/character?model=ideogram%2Fcharacter"
+  },
+  {
+   "desc": "ideogram character-remix, image-to-image, TURBO",
+   "kind": "image",
+   "models": [
+    "ideogram/character-remix"
+   ],
+   "credits": 12.0,
+   "unit": "per image",
+   "usd": 0.06,
+   "fal_usd": 0.1,
+   "page": "https://kie.ai/ideogram/character?model=ideogram%2Fcharacter-remix"
+  },
+  {
+   "desc": "ideogram character-edit, image-to-image, QUALITY",
+   "kind": "image",
+   "models": [
+    "ideogram/character-edit"
+   ],
+   "credits": 24.0,
+   "unit": "per image",
+   "usd": 0.12,
+   "fal_usd": 0.2,
+   "page": "https://kie.ai/ideogram/character?model=ideogram%2Fcharacter-edit"
+  },
+  {
+   "desc": "ideogram character-edit, image-to-image, TURBO",
+   "kind": "image",
+   "models": [
+    "ideogram/character-edit"
+   ],
+   "credits": 12.0,
+   "unit": "per image",
+   "usd": 0.06,
+   "fal_usd": 0.1,
+   "page": "https://kie.ai/ideogram/character?model=ideogram%2Fcharacter-edit"
+  },
+  {
+   "desc": "ideogram character-edit, image-to-image, BALANCED",
+   "kind": "image",
+   "models": [
+    "ideogram/character-edit"
+   ],
+   "credits": 18.0,
+   "unit": "per image",
+   "usd": 0.09,
+   "fal_usd": 0.15,
+   "page": "https://kie.ai/ideogram/character?model=ideogram%2Fcharacter-edit"
+  },
+  {
+   "desc": "Kling 2.1, video-generation, Pro-10.0s",
+   "kind": "video",
+   "models": [
+    "kling/v2-1-pro"
+   ],
+   "credits": 176.0,
+   "unit": "per video",
+   "usd": 0.88,
+   "fal_usd": 0.98,
+   "page": "https://kie.ai/kling/v2-1?model=kling%2Fv2-1-pro"
+  },
+  {
+   "desc": "Kling 2.1, video-generation, Standard-5.0s",
+   "kind": "video",
+   "models": [
+    "kling/v2-1-standard"
+   ],
+   "credits": 50.5,
+   "unit": "per video",
+   "usd": 0.2525,
+   "fal_usd": 0.28,
+   "page": "https://kie.ai/kling/v2-1?model=kling%2Fv2-1-standard"
+  },
+  {
+   "desc": "Kling 2.1, video-generation, Standard-10.0s",
+   "kind": "video",
+   "models": [
+    "kling/v2-1-standard"
+   ],
+   "credits": 101.0,
+   "unit": "per video",
+   "usd": 0.505,
+   "fal_usd": 0.56,
+   "page": "https://kie.ai/kling/v2-1?model=kling%2Fv2-1-standard"
+  },
+  {
+   "desc": "Kling 2.1, video-generation, Pro-5.0s",
+   "kind": "video",
+   "models": [
+    "kling/v2-1-pro"
+   ],
+   "credits": 88.0,
+   "unit": "per video",
+   "usd": 0.44,
+   "fal_usd": 0.49,
+   "page": "https://kie.ai/kling/v2-1?model=kling%2Fv2-1-pro"
+  },
+  {
+   "desc": "ideogram v3, text-to-image, QUALITY",
+   "kind": "image",
+   "models": [
+    "ideogram/v3-text-to-image"
+   ],
+   "credits": 10.0,
+   "unit": "per image",
+   "usd": 0.05,
+   "fal_usd": 0.09,
+   "page": "https://kie.ai/ideogram/v3?model=ideogram%2Fv3-text-to-image"
+  },
+  {
+   "desc": "ideogram v3, text-to-image, TURBO",
+   "kind": "image",
+   "models": [
+    "ideogram/v3-text-to-image"
+   ],
+   "credits": 3.5,
+   "unit": "per image",
+   "usd": 0.0175,
+   "fal_usd": 0.03,
+   "page": "https://kie.ai/ideogram/v3?model=ideogram%2Fv3-text-to-image"
+  },
+  {
+   "desc": "ideogram v3, text-to-image, BALANCED",
+   "kind": "image",
+   "models": [
+    "ideogram/v3-text-to-image"
+   ],
+   "credits": 7.0,
+   "unit": "per image",
+   "usd": 0.035,
+   "fal_usd": 0.06,
+   "page": "https://kie.ai/ideogram/v3?model=ideogram%2Fv3-text-to-image"
+  },
+  {
+   "desc": "Wan 2.2 A14B Turbo API image to Video, 720p",
+   "kind": "video",
+   "models": [
+    "wan/2-2-a14b-image-to-video-turbo"
+   ],
+   "credits": 16.0,
+   "unit": "per second",
+   "usd": 0.08,
+   "fal_usd": 0.1,
+   "page": "https://kie.ai/wan/v2-2?model=wan%2F2-2-a14b-image-to-video-turbo"
+  },
+  {
+   "desc": "Wan 2.2 A14B Turbo API text to Video, 720p",
+   "kind": "video",
+   "models": [
+    "wan/2-2-a14b-text-to-video-turbo"
+   ],
+   "credits": 16.0,
+   "unit": "per second",
+   "usd": 0.08,
+   "fal_usd": 0.1,
+   "page": "https://kie.ai/wan/v2-2?model=wan%2F2-2-a14b-text-to-video-turbo"
+  },
+  {
+   "desc": "Wan 2.2 A14B Turbo API image to Video, 480p",
+   "kind": "video",
+   "models": [
+    "wan/2-2-a14b-image-to-video-turbo"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": 0.05,
+   "page": "https://kie.ai/wan/v2-2?model=wan%2F2-2-a14b-image-to-video-turbo"
+  },
+  {
+   "desc": "Wan 2.2 A14B Turbo API text to Video, 480p",
+   "kind": "video",
+   "models": [
+    "wan/2-2-a14b-text-to-video-turbo"
+   ],
+   "credits": 8.0,
+   "unit": "per second",
+   "usd": 0.04,
+   "fal_usd": 0.05,
+   "page": "https://kie.ai/wan/v2-2?model=wan%2F2-2-a14b-text-to-video-turbo"
+  },
+  {
+   "desc": "seedream 3.0",
+   "kind": "image",
+   "models": [
+    "bytedance/seedream"
+   ],
+   "credits": 3.5,
+   "unit": "per image",
+   "usd": 0.0175,
+   "fal_usd": null,
+   "page": "https://kie.ai/seedream"
+  },
+  {
+   "desc": "seedream v4, text-to-image",
+   "kind": "image",
+   "models": [
+    "bytedance/seedream-v4-text-to-image"
+   ],
+   "credits": 5.0,
+   "unit": "per image",
+   "usd": 0.025,
+   "fal_usd": 0.04,
+   "page": "https://kie.ai/seedream-api?model=bytedance%2Fseedream-v4-text-to-image"
+  },
+  {
+   "desc": "seedream v4, edit",
+   "kind": "image",
+   "models": [
+    "bytedance/seedream-v4-edit"
+   ],
+   "credits": 5.0,
+   "unit": "per image",
+   "usd": 0.025,
+   "fal_usd": 0.04,
+   "page": "https://kie.ai/seedream-api?model=bytedance%2Fseedream-v4-edit"
+  },
+  {
+   "desc": "bytedance/seedance-v1-lite, text-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-lite-text-to-video"
+   ],
+   "credits": 10.0,
+   "unit": "per second",
+   "usd": 0.05,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-lite-text-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-lite, text-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-lite-text-to-video"
+   ],
+   "credits": 4.5,
+   "unit": "per second",
+   "usd": 0.0225,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-lite-text-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-lite, text-to-video, 480p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-lite-text-to-video"
+   ],
+   "credits": 2.0,
+   "unit": "per second",
+   "usd": 0.01,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-lite-text-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-lite, image-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-lite-image-to-video"
+   ],
+   "credits": 10.0,
+   "unit": "per second",
+   "usd": 0.05,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-lite-image-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-lite, image-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-lite-image-to-video"
+   ],
+   "credits": 4.5,
+   "unit": "per second",
+   "usd": 0.0225,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-lite-image-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-lite, image-to-video, 480p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-lite-image-to-video"
+   ],
+   "credits": 2.0,
+   "unit": "per second",
+   "usd": 0.01,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-lite-image-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-pro-fast, image-to-video, 1080p-10s",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-pro-fast-image-to-video"
+   ],
+   "credits": 72.0,
+   "unit": "per video",
+   "usd": 0.36,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-pro-fast-image-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-pro-fast, image-to-video, 1080p-5s",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-pro-fast-image-to-video"
+   ],
+   "credits": 36.0,
+   "unit": "per video",
+   "usd": 0.18,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-pro-fast-image-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-pro-fast, image-to-video, 720p-10s",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-pro-fast-image-to-video"
+   ],
+   "credits": 36.0,
+   "unit": "per video",
+   "usd": 0.18,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-pro-fast-image-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-pro-fast, image-to-video, 720p-5s",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-pro-fast-image-to-video"
+   ],
+   "credits": 16.0,
+   "unit": "per video",
+   "usd": 0.08,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-pro-fast-image-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-pro, text-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-pro-text-to-video"
+   ],
+   "credits": 14.0,
+   "unit": "per second",
+   "usd": 0.07,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-pro-text-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-pro, text-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-pro-text-to-video"
+   ],
+   "credits": 6.0,
+   "unit": "per second",
+   "usd": 0.03,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-pro-text-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-pro, text-to-video, 480p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-pro-text-to-video"
+   ],
+   "credits": 2.8,
+   "unit": "per second",
+   "usd": 0.014,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-pro-text-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-pro, image-to-video, 1080p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-pro-image-to-video"
+   ],
+   "credits": 14.0,
+   "unit": "per second",
+   "usd": 0.07,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-pro-image-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-pro, image-to-video, 720p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-pro-image-to-video"
+   ],
+   "credits": 6.0,
+   "unit": "per second",
+   "usd": 0.03,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-pro-image-to-video"
+  },
+  {
+   "desc": "bytedance/seedance-v1-pro, image-to-video, 480p",
+   "kind": "video",
+   "models": [
+    "bytedance/v1-pro-image-to-video"
+   ],
+   "credits": 2.8,
+   "unit": "per second",
+   "usd": 0.014,
+   "fal_usd": null,
+   "page": "https://kie.ai/bytedance/seedance-v1?model=bytedance%2Fv1-pro-image-to-video"
+  },
+  {
+   "desc": "Topaz Image Upscaler, image-upscale, 4K",
+   "kind": "image",
+   "models": [
+    "topaz/image-upscale"
+   ],
+   "credits": 20.0,
+   "unit": "per image",
+   "usd": 0.1,
+   "fal_usd": 0.16,
+   "page": "https://kie.ai/topaz-image-upscale"
+  },
+  {
+   "desc": "Topaz Image Upscaler, image-upscale, 2K",
+   "kind": "image",
+   "models": [
+    "topaz/image-upscale"
+   ],
+   "credits": 10.0,
+   "unit": "per image",
+   "usd": 0.05,
+   "fal_usd": 0.08,
+   "page": "https://kie.ai/topaz-image-upscale"
+  },
+  {
+   "desc": "kling 2.6 motion control, video to video, 1080P",
+   "kind": "video",
+   "models": [
+    "kling-2.6/motion-control"
+   ],
+   "credits": 20.2,
+   "unit": "per second",
+   "usd": 0.101,
+   "fal_usd": 0.112,
+   "page": "https://kie.ai/kling-2.6-motion-control"
+  },
+  {
+   "desc": "kling 2.6 motion control, video-to-video, 720P",
+   "kind": "video",
+   "models": [
+    "kling-2.6/motion-control"
+   ],
+   "credits": 12.6,
+   "unit": "per second",
+   "usd": 0.063,
+   "fal_usd": 0.07,
+   "page": "https://kie.ai/kling-2.6-motion-control"
+  },
+  {
+   "desc": "gpt image 1.5, image-to-image, high",
+   "kind": "image",
+   "models": [
+    "gpt-image/1.5-image-to-image"
+   ],
+   "credits": 22.0,
+   "unit": "per image",
+   "usd": 0.11,
+   "fal_usd": 0.133,
+   "page": "https://kie.ai/gpt-image-1.5?model=gpt-image%2F1.5-image-to-image"
+  },
+  {
+   "desc": "gpt image 1.5, image-to-image, medium",
+   "kind": "image",
+   "models": [
+    "gpt-image/1.5-image-to-image"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": 0.034,
+   "page": "https://kie.ai/gpt-image-1.5?model=gpt-image%2F1.5-image-to-image"
+  },
+  {
+   "desc": "gpt image 1.5, text-to-image, high",
+   "kind": "image",
+   "models": [
+    "gpt-image/1.5-text-to-image"
+   ],
+   "credits": 22.0,
+   "unit": "per image",
+   "usd": 0.11,
+   "fal_usd": 0.133,
+   "page": "https://kie.ai/gpt-image-1.5?model=gpt-image%2F1.5-text-to-image"
+  },
+  {
+   "desc": "gpt image 1.5, text-to-image, medium",
+   "kind": "image",
+   "models": [
+    "gpt-image/1.5-text-to-image"
+   ],
+   "credits": 4.0,
+   "unit": "per image",
+   "usd": 0.02,
+   "fal_usd": 0.034,
+   "page": "https://kie.ai/gpt-image-1.5?model=gpt-image%2F1.5-text-to-image"
+  },
+  {
+   "desc": "google imagen4, text-to-image, default",
+   "kind": "image",
+   "models": [
+    "google/imagen4"
+   ],
+   "credits": 8.0,
+   "unit": "per request",
+   "usd": 0.04,
+   "fal_usd": null,
+   "page": "https://kie.ai/google/imagen4?model=google%2Fimagen4"
+  },
+  {
+   "desc": "Kling 2.1 Master, image-to-video, 5s",
+   "kind": "video",
+   "models": [
+    "kling/v2-1-master-image-to-video"
+   ],
+   "credits": 252.0,
+   "unit": "per video",
+   "page": "https://kie.ai/kling/v2-1",
+   "usd": 1.26,
+   "fal_usd": null,
+   "manual": true
+  },
+  {
+   "desc": "Kling 2.1 Master, image-to-video, 10s",
+   "kind": "video",
+   "models": [
+    "kling/v2-1-master-image-to-video"
+   ],
+   "credits": 504.0,
+   "unit": "per video",
+   "page": "https://kie.ai/kling/v2-1",
+   "usd": 2.52,
+   "fal_usd": null,
+   "manual": true
+  },
+  {
+   "desc": "Kling 2.1 Master, text-to-video, 5s",
+   "kind": "video",
+   "models": [
+    "kling/v2-1-master-text-to-video"
+   ],
+   "credits": 252.0,
+   "unit": "per video",
+   "page": "https://kie.ai/kling/v2-1",
+   "usd": 1.26,
+   "fal_usd": null,
+   "manual": true
+  },
+  {
+   "desc": "Kling 2.1 Master, text-to-video, 10s",
+   "kind": "video",
+   "models": [
+    "kling/v2-1-master-text-to-video"
+   ],
+   "credits": 504.0,
+   "unit": "per video",
+   "page": "https://kie.ai/kling/v2-1",
+   "usd": 2.52,
+   "fal_usd": null,
+   "manual": true
+  }
+ ]
+}
