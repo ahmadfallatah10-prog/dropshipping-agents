@@ -12,3 +12,7 @@
 - When the user explicitly activates QC as the final gate for a workflow, nothing is published or executed until `quality-control` returns APPROVED **and** the user gives business authorization.
 - QC approval is quality approval only; final business authorization always belongs to the user.
 - Never publish, purchase, modify or delete anything (Shopify, AutoDS, Higgsfield, social platforms) without the user's explicit authorization.
+
+## Video Production
+- For any competitor-video product swap or short-form video edit, first read `docs/video-swap-playbook.md`. It holds the owner's standing preferences (Kie only, no blur, red 50°C / blue 5°C, product in the hole, matte frost, etc.), the Kie API workflow and lessons learned.
+- Product and display reference images live in `assets/products/`.
